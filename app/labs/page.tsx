@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import type { LucideIcon } from 'lucide-react';
 import {
+    ArrowRight,
     Bot,
     CircuitBoard,
     ScanEye,
@@ -120,24 +121,27 @@ const faqItems = [
 ];
 
 export const metadata: Metadata = {
-    title: 'Strucureo Labs: Research on Problems That Repeat',
+    title: 'Frontier AI, Vision & Systems R&D Studio | Strucureo Labs',
     description:
-        'Strucureo Labs researches agentic systems and evaluation, machine vision and inspection, secure data infrastructure, and embedded prototypes — and labels what is proven and what is still a concept.',
+        'Strucureo Labs engineers frontier AI agent evaluation, machine vision inspection, and secure systems prototypes for UAE and Singapore. Empirical limits stated.',
     keywords: [
         'Strucureo Labs',
-        'agentic systems research',
+        'frontier AI research studio',
+        'AI agent evaluation',
         'machine vision research',
+        'machine vision inspection UAE',
         'secure data infrastructure',
         'embedded systems prototypes',
         'engineering studio research',
+        'applied R&D Singapore',
     ],
     alternates: {
         canonical: `${SITE_URL}/labs`,
     },
     openGraph: {
-        title: 'Strucureo Labs: Research on Problems That Repeat',
+        title: 'Frontier AI, Vision & Systems R&D Studio | Strucureo Labs',
         description:
-            'Agentic systems, machine vision, secure data infrastructure and embedded prototypes — with the maturity of each one stated.',
+            'Empirical AI agent evaluation, machine vision inspection, and secure systems prototypes — with the maturity of each track stated.',
         url: `${SITE_URL}/labs`,
         siteName: 'Strucureo',
         type: 'website',
@@ -159,6 +163,25 @@ export default function LabsPage() {
         { name: 'Labs', url: `${SITE_URL}/labs` },
     ]);
     const faqSchema = faqPageNode(faqItems);
+    const labsOrgSchema = {
+        '@context': 'https://schema.org',
+        '@type': 'ResearchOrganization',
+        '@id': `${SITE_URL}/#labs`,
+        name: 'Strucureo Labs',
+        url: `${SITE_URL}/labs`,
+        description:
+            'Strucureo Labs is the research arm of Strucureo, turning repeated engineering challenges into evaluated AI agents, computer vision pipelines, and embedded prototypes.',
+        parentOrganization: {
+            '@type': 'Organization',
+            name: 'Strucureo',
+            url: SITE_URL,
+        },
+        areaServed: [
+            { '@type': 'Country', name: 'United Arab Emirates' },
+            { '@type': 'Country', name: 'Singapore' },
+            { '@type': 'Country', name: 'India' },
+        ],
+    };
 
     return (
         <main className="min-h-screen bg-white text-[#111111] selection:bg-[#111111] selection:text-white">
@@ -169,6 +192,10 @@ export default function LabsPage() {
             <script
                 type="application/ld+json"
                 dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+            />
+            <script
+                type="application/ld+json"
+                dangerouslySetInnerHTML={{ __html: JSON.stringify(labsOrgSchema) }}
             />
 
             <SiteHeader />
@@ -185,6 +212,54 @@ export default function LabsPage() {
                 ]}
             />
 
+            {/* Above-the-fold Labs Discovery CTA Bar */}
+            <section className="border-y border-[#111111]/10 px-6 py-10 md:px-12 lg:px-24 bg-[#fafafa]">
+                <div className="mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-8">
+                    <div>
+                        <p className="text-xs font-mono uppercase tracking-[0.2em] text-[#555555] mb-2">
+                            Frontier R&D & Applied Prototyping
+                        </p>
+                        <h2 className="text-2xl md:text-3xl font-bold tracking-tight">
+                            Exploring frontier AI, vision, or embedded systems?
+                        </h2>
+                        <p className="text-sm md:text-base text-[#6E6E6E] mt-2 max-w-xl leading-relaxed">
+                            Direct R&D discovery with our engineering team. Empirical evaluation, rigorous failure analysis, and rapid prototype validation before production rollout.
+                        </p>
+                    </div>
+                    <div className="flex flex-wrap items-center gap-4 shrink-0">
+                        <a
+                            href="#contact"
+                            className="px-8 py-4 bg-[#111111] text-white font-bold tracking-widest text-xs uppercase hover:bg-black/80 transition-colors inline-flex items-center gap-2"
+                        >
+                            Explore a Prototype
+                            <ArrowRight className="w-4 h-4" />
+                        </a>
+                        <a
+                            href="https://wa.me/919344275731?text=Hi%20Strucureo%20team,%20I%20would%20like%20to%20discuss%20a%20Labs%20research%20or%20prototype%20project."
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="px-6 py-4 border border-[#111111] text-[#111111] font-bold tracking-widest text-xs uppercase hover:bg-[#111111] hover:text-white transition-colors inline-flex items-center gap-2"
+                        >
+                            WhatsApp Engineering
+                        </a>
+                    </div>
+                </div>
+                <div className="mt-8 pt-6 border-t border-[#111111]/10 grid grid-cols-1 sm:grid-cols-3 gap-4 text-xs font-mono text-[#555555]">
+                    <div className="flex items-center gap-2">
+                        <span className="w-1.5 h-1.5 rounded-full bg-[#111111]" />
+                        <span>Empirical evaluation harnesses</span>
+                    </div>
+                    <div className="flex items-center gap-2">
+                        <span className="w-1.5 h-1.5 rounded-full bg-[#111111]" />
+                        <span>Real-world stress & failure tests</span>
+                    </div>
+                    <div className="flex items-center gap-2">
+                        <span className="w-1.5 h-1.5 rounded-full bg-[#111111]" />
+                        <span>Maturity limits clearly documented</span>
+                    </div>
+                </div>
+            </section>
+
             <SplitList
                 eyebrow="What Labs Researches"
                 title="Research tracks"
@@ -198,9 +273,17 @@ export default function LabsPage() {
                         title={area.title}
                         desc={area.description}
                         extra={
-                            <p className="mt-6 leading-relaxed text-[#6E6E6E]">
-                                {area.includes.join(' · ')}
-                            </p>
+                            <div className="mt-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                                <p className="leading-relaxed text-[#6E6E6E]">
+                                    {area.includes.join(' · ')}
+                                </p>
+                                <a
+                                    href="#contact"
+                                    className="inline-flex items-center gap-1.5 text-xs font-mono uppercase tracking-widest font-bold text-[#111111] hover:opacity-60 transition-opacity shrink-0"
+                                >
+                                    Inquire on this track <ArrowRight className="w-3.5 h-3.5" />
+                                </a>
+                            </div>
                         }
                     />
                 ))}
