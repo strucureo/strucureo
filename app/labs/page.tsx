@@ -179,7 +179,6 @@ export default function LabsPage() {
         areaServed: [
             { '@type': 'Country', name: 'United Arab Emirates' },
             { '@type': 'Country', name: 'Singapore' },
-            { '@type': 'Country', name: 'India' },
         ],
     };
 

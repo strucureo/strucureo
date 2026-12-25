@@ -208,14 +208,14 @@ export default function AboutPage() {
                     </p>
                     <h2 className="text-4xl md:text-5xl font-bold tracking-tighter mt-12 mb-6">Where we work</h2>
                     <p className="text-lg text-[#6E6E6E] leading-relaxed">
-                        Our focus is the UAE (Dubai, Abu Dhabi) and India (Chennai, Bangalore, Mumbai), and we work with clients globally, overlapping both time zones.
+                        Our primary focus is the UAE (Dubai, Abu Dhabi) and Singapore, operated remotely with overlapping business hours. Other markets (including India) are handled case by case, and we do not claim a local office in either market.
                     </p>
                     <p className="mt-8 text-lg text-[#6E6E6E]">
                         See <a href="/approach" className="underline underline-offset-4 hover:opacity-60">how we work</a>, the{' '}
                         <a href="/community" className="underline underline-offset-4 hover:opacity-60">community</a> we are starting, and our{' '}
                         <a href="/faq" className="underline underline-offset-4 hover:opacity-60">FAQ</a>.
                     </p>
-                    <p className="mt-4 text-sm uppercase tracking-widest opacity-40">Updated 2026-10-10</p>
+                    <p className="mt-4 text-sm uppercase tracking-widest opacity-40">Updated 2026-12-25</p>
                 </div>
             </Section>
 
