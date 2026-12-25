@@ -176,14 +176,14 @@ export default async function BlogPostPage({ params }: PageProps) {
                         Built something useful?
                     </h2>
                     <p className="mb-6 text-lg text-[#6E6E6E]">
-                        Got a manual workflow or a bottleneck you want to remove? We package proven solutions into custom software, automation and AI chatbots — usually in days to a few weeks.
+                        Have a technical problem across embedded systems, agentic operations, or secure infrastructure? We diagnose the root cause first and engineer the system around it.
                     </p>
                     <div className="flex flex-wrap gap-4">
                         <a href="/services" className="px-8 py-4 bg-[#111111] text-white font-bold tracking-widest text-sm hover:bg-black/80 transition-colors uppercase">
-                            See our services
+                            See Build capabilities
                         </a>
-                        <a href="/blog/how-much-does-an-mvp-cost-in-india-and-dubai" className="px-8 py-4 border border-[#111111] text-[#111111] font-bold tracking-widest text-sm hover:bg-[#111111] hover:text-white transition-colors uppercase">
-                            How much an MVP costs
+                        <a href="/approach" className="px-8 py-4 border border-[#111111] text-[#111111] font-bold tracking-widest text-sm hover:bg-[#111111] hover:text-white transition-colors uppercase">
+                            How we work
                         </a>
                     </div>
                 </div>

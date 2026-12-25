@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { Building2, Globe, CreditCard, Layers, Bot, Cog, Rocket } from 'lucide-react';
+import { Building2, Globe, ShieldCheck, Layers, Bot, CircuitBoard, ScanEye } from 'lucide-react';
 import { FAQAccordion } from '@/components/FAQAccordion';
 import { SiteHeader } from '@/components/shared/SiteHeader';
 import { PageHero } from '@/components/shared/PageHero';
@@ -14,80 +14,80 @@ const SITE_URL = 'https://www.strucureo.com';
 
 const uaeCapabilities = [
     {
-        title: 'Operations & Workflow Automation',
+        title: 'Embedded & Connected Systems',
         description:
-            'Move operational processes off fragile spreadsheets and manual handoffs. Built for fabrication, construction, trade, and logistics businesses needing real-time job and production tracking.',
+            'Embedded Linux, device integration, gateways, and hardware–software boundaries for industrial and operational environments across the Emirates.',
         includes: [
-            'Job & project milestone tracking',
-            'Field & site operational logging',
-            'Automated inventory & resource allocation',
-            'Custom internal dashboards & reporting',
+            'Embedded Linux & firmware interfaces',
+            'Industrial gateways & telemetry pipelines',
+            'Sensor and field-bus integration',
+            'Hardware–software boundary engineering',
         ],
-        icon: Cog,
+        icon: CircuitBoard,
     },
     {
-        title: 'Bespoke ERP & Internal Portals',
+        title: 'Production Agentic Operations',
         description:
-            'Tailored enterprise software designed around how your UAE business actually operates, without recurring per-seat subscription creep or restrictive feature lock-in.',
+            'Bounded AI agents, orchestration, and tool integrations built with evaluation harnesses so operational behaviour is observed, measurable, and reviewable.',
         includes: [
-            'Role-based staff & manager portals',
-            'UAE VAT-ready invoice & record keeping',
-            'Vendor & procurement workflows',
-            'Audit trails & permission hierarchies',
-        ],
-        icon: Layers,
-    },
-    {
-        title: 'AI Chatbots & Automated Client Intake',
-        description:
-            'Intelligent conversational agents and automated qualification bots deployed across your website and messaging channels to capture and route inbound business leads around the clock.',
-        includes: [
-            '24/7 lead qualification & routing',
-            'Multi-channel messaging integration',
-            'Instant responses for MENA client inquiries',
-            'Direct syncing with internal CRMs & databases',
+            'Agent design & tool integration',
+            'Workflow orchestration with human escalation',
+            'Evaluation harnesses & failure analysis',
+            'Auditable execution logs',
         ],
         icon: Bot,
     },
     {
-        title: 'Startup MVPs & Web Platforms',
+        title: 'Machine Vision & Inspection',
         description:
-            'Rapid product engineering for founders in DIFC, ADGM, and across Dubai and Abu Dhabi. Production-grade software delivered in days to weeks to validate and scale your product.',
+            'Visual inspection and defect detection pipelines paired with uncertain-case routing and expert confirmation loops.',
         includes: [
-            'Modern cloud architecture (Next.js, TypeScript)',
-            'MENA payment gateway integration',
-            'Secure authentication & user dashboards',
-            'Fixed-scope MVP delivery sprints',
+            'Visual inspection workflows',
+            'Defect detection & candidate evaluation',
+            'Uncertain-case routing to experts',
+            'Controlled line deployment',
         ],
-        icon: Rocket,
+        icon: ScanEye,
+    },
+    {
+        title: 'Secure Data & Software Infrastructure',
+        description:
+            'Permissioned data access, isolation, policy enforcement, backends, and APIs designed for enterprise reliability and sensitive workloads.',
+        includes: [
+            'Threat modelling & isolation',
+            'Permissioned access & policy enforcement',
+            'Backends, APIs & platform architecture',
+            'Documented operating limits & handover',
+        ],
+        icon: Layers,
     },
 ];
 
 const faqItems = [
     {
-        question: 'Does Strucureo work with businesses and startups based in Dubai and the UAE?',
-        answer: 'Yes. We work directly with businesses, operators, and startups across Dubai, Abu Dhabi, Sharjah, and the wider UAE. Whether you require bespoke operations software, an MVP for a DIFC or ADGM startup, or an internal ERP system, our team delivers with dedicated timezone overlap during Gulf business hours.'
+        question: 'Does Strucureo work with enterprises and industrial teams in the UAE?',
+        answer: 'Yes. The UAE — alongside Singapore — is our primary focus for enterprise and industrial engagements across embedded AI, agentic operations, machine vision, and secure systems. We work remotely with overlapping Gulf Standard Time (GST) hours and do not claim a local office in the UAE.',
     },
     {
-        question: 'What is the typical cost of custom software development in the UAE?',
-        answer: 'Pricing depends strictly on scope. We provide transparent, fixed-price milestone roadmaps before any code is written, eliminating surprise cost overruns. Our initial project roadmaps give you clear deliverables, exact timelines, and fixed costs in AED or your preferred currency.'
+        question: 'How are UAE engagements scoped and priced?',
+        answer: 'Each engagement is scoped and priced on its own engineering work after discovery and feasibility. We agree stage boundaries and deliverables in AED or USD before build begins, with no surprise overruns and no website-project price floors.',
     },
     {
-        question: 'Can you integrate local UAE and MENA payment gateways?',
-        answer: 'Yes. We integrate regional payment providers including PayTabs, Telr, Checkout.com, and Stripe, customized for local payment preferences and currency handling.'
+        question: 'Do you handle both hardware and software integration?',
+        answer: 'Where the problem crosses the hardware–software boundary, yes. Embedded Linux, gateways, and device interfaces sit alongside our software and AI engineering. Procurement, certification, and on-site installation are agreed explicitly per engagement.',
     },
     {
-        question: 'How fast can you build and launch a custom system or MVP?',
-        answer: 'We build in focused, rapid sprints. Most custom operational tools and startup MVPs are delivered in days to a few weeks, allowing teams to test workflows and begin generating ROI immediately without lengthy corporate agency delays.'
+        question: 'How long does an engagement take?',
+        answer: 'We do not quote fixed timelines before discovery. Engagements move through Discovery, Feasibility, Prototype, Pilot, and Production & Support — and can stop at any stage if the evidence does not justify continuing.',
     },
     {
-        question: 'Why choose custom software over monthly subscription SaaS tools?',
-        answer: 'Many UAE businesses outgrow generic SaaS platforms due to expensive per-seat licensing, lack of custom field support, and fragmented workflows across different tools. A dedicated system is owned by you, built precisely around your operational rules, and eliminates ongoing subscription creep.'
+        question: 'How do you handle security, data residency, and IP?',
+        answer: 'Security architecture, permission boundaries, and data residency requirements are defined during discovery and written into the MSA/SOW. Upon full payment, custom client IP transfers as specified in the agreement.',
     },
     {
-        question: 'Do you only work with companies located in Dubai?',
-        answer: 'No. We support clients throughout Dubai, Abu Dhabi, Sharjah, and across the Emirates through a streamlined remote process with shared staging portals and direct engineer communication. For in-person consultations, contact support@strucureo.com.'
-    }
+        question: 'Do you only work with companies in Dubai?',
+        answer: 'No. We support enterprise and industrial teams across Dubai, Abu Dhabi, Sharjah, and the wider Emirates remotely with direct engineer-to-engineer communication.',
+    },
 ];
 
 const breadcrumbSchema = breadcrumbList([
@@ -108,26 +108,25 @@ const serviceSchema = {
 };
 
 export const metadata: Metadata = {
-    title: 'Custom Software & Operations Automation in Dubai & UAE | Strucureo',
+    title: 'Embedded AI, Agentic Operations & Secure Systems in the UAE | Strucureo',
     description:
-        'Engineering studio building custom software, internal ERPs, operations automation and AI systems for businesses in Dubai & Abu Dhabi. Fixed AED pricing, delivered in weeks.',
+        'Remote engineering studio for embedded and physical-world AI, production agentic operations, machine vision, and secure systems for UAE enterprise and industrial teams.',
     keywords: [
-        'custom software development UAE',
-        'software development company Dubai',
-        'operations software Dubai',
-        'ERP systems UAE',
-        'construction fabrication software UAE',
-        'AI chatbot development UAE',
-        'startup MVP development Dubai',
         'engineering studio UAE',
+        'embedded systems engineering Dubai',
+        'physical-world AI UAE',
+        'production agentic operations Dubai',
+        'machine vision inspection UAE',
+        'secure AI infrastructure UAE',
+        'systems engineering Abu Dhabi',
     ],
     alternates: {
         canonical: `${SITE_URL}/uae`,
     },
     openGraph: {
-        title: 'Custom Software & Operations Automation in Dubai & UAE | Strucureo',
+        title: 'Embedded AI, Agentic Operations & Secure Systems in the UAE | Strucureo',
         description:
-            'Engineering studio building custom software, internal ERPs, operations automation and AI systems for businesses in Dubai & Abu Dhabi. Fixed AED pricing, delivered in weeks.',
+            'Engineering studio for embedded AI, agentic operations, machine vision, and secure systems supporting UAE enterprise and industrial teams.',
         url: `${SITE_URL}/uae`,
         siteName: 'Strucureo',
         type: 'website',
@@ -164,21 +163,21 @@ export default function UAEPage() {
 
             <PageHero
                 eyebrow="United Arab Emirates"
-                title="Custom software and operations systems for businesses in the UAE"
-                intro="Strucureo engineers custom software, internal operations platforms, ERPs and AI automation for companies across Dubai, Abu Dhabi and the Emirates. Fixed-price roadmaps in AED, delivered in days to a few weeks."
-                definition="Strucureo is an engineering studio delivering client software, operational ERPs, and startup MVPs for businesses across the UAE. Projects start from a clear diagnosis and transparent fixed-price milestones."
+                title="Embedded AI, agentic operations, and secure systems for the UAE"
+                intro="Strucureo works remotely with enterprise and industrial teams across Dubai, Abu Dhabi, and the wider Emirates — engineering hardware–software systems, evaluated AI agents, machine vision pipelines, and secure infrastructure."
+                definition="Strucureo is a remote engineering studio focused on the UAE and Singapore. We do not claim a local office in the UAE; every engagement begins with discovery and feasibility before build."
                 points={[
-                    { number: '01', label: 'Fixed AED roadmaps & milestone pricing' },
-                    { number: '02', label: 'Timezone overlap & 4h response window' },
-                    { number: '03', label: 'Delivery in days to a few weeks' },
-                    { number: '04', label: 'PayTabs, Telr & MENA gateway integration' },
+                    { number: '01', label: 'Discovery & feasibility before build' },
+                    { number: '02', label: 'Gulf Standard Time (GST) overlap' },
+                    { number: '03', label: 'Embedded, AI & secure systems' },
+                    { number: '04', label: 'Scoped in AED or USD per stage' },
                 ]}
             />
 
             <SplitList
                 eyebrow="Capabilities for the UAE"
-                title="Systems built for how regional businesses operate"
-                intro="From fabrication and construction tracking to internal ERPs and startup MVPs, we replace disconnected spreadsheets with tailored software."
+                title="Engineered for high-trust operations"
+                intro="Capabilities describe the engineering scope we take on across Build, Labs, and Industries — not a commodity product catalogue."
             >
                 {uaeCapabilities.map((capability, index) => (
                     <NumberedRow
@@ -201,18 +200,18 @@ export default function UAEPage() {
                 {[
                     {
                         icon: Building2,
-                        title: 'Local Commercial Relevance',
-                        desc: 'Designed around the business environment in Dubai, Abu Dhabi, DIFC, and ADGM with Gulf Standard Time (GST) communication.',
+                        title: 'Enterprise & Industrial Focus',
+                        desc: 'Remote collaboration with engineering, operations, and product leaders across Dubai, Abu Dhabi, DIFC, and ADGM during Gulf business hours.',
                     },
                     {
                         icon: Globe,
-                        title: 'Transparent AED Contracts',
-                        desc: 'Fixed-price milestone agreements invoiced in AED with clear specifications before any build begins.',
+                        title: 'Stage-Gated Scoping',
+                        desc: 'Clear AED or USD agreements for each stage — discovery, feasibility, prototype, pilot, and production — with no open-ended commitments.',
                     },
                     {
-                        icon: CreditCard,
-                        title: 'MENA Gateway Integrations',
-                        desc: 'Native integrations with PayTabs, Telr, Checkout.com, and Stripe fitted to your customer checkout or billing workflows.',
+                        icon: ShieldCheck,
+                        title: 'Security & Handover Discipline',
+                        desc: 'Permissioned access, threat modelling, documented operating limits, and full IP handover written into every Statement of Work.',
                     },
                 ].map((feature, index) => (
                     <NumberedRow
@@ -232,7 +231,7 @@ export default function UAEPage() {
                         UAE FAQ
                     </p>
                     <h2 className="mb-8 text-4xl font-bold tracking-tighter md:text-6xl">
-                        Common questions from our UAE clients.
+                        Common questions from UAE teams.
                     </h2>
                     <FAQAccordion items={faqItems} />
                 </div>

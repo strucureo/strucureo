@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
     title: 'Privacy Policy | Strucureo',
-    description: 'Strucureo privacy policy: how we collect, use and protect your data when you work with our UAE & India engineering studio. Contact support@strucureo.com.',
+    description: 'Strucureo privacy policy: how we collect, use and protect data across our remote engineering studio focused on the UAE and Singapore. Contact support@strucureo.com.',
     alternates: {
         canonical: 'https://www.strucureo.com/privacy',
     },

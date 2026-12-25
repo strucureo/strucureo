@@ -24,7 +24,7 @@ export const repeatedProblems: Post = {
         {
             type: 'paragraph',
             segments: [
-                { text: 'Labs does not chase technology for its own sake. A research track opens when a pattern appears across real projects: the third chatbot that needs the same document Q&A behaviour, the second ERP that needs the same approval flow. Two occurrences are a coincidence worth noting. Three are a candidate for research.' },
+                { text: 'Labs does not chase technology for its own sake. A research track opens when a pattern appears across real engagements: the third agentic workflow that needs the same evaluation harness, the second inspection pipeline that needs the same uncertain-case routing loop. Two occurrences are a coincidence worth noting. Three are a candidate for research.' },
             ],
         },
         {

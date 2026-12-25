@@ -8,10 +8,6 @@ import { Contact } from '@/components/sections/Contact';
 
 const SITE_URL = 'https://www.strucureo.com';
 
-type PageProps = {
-    params: Promise<{ locale: string }>;
-};
-
 type FAQItem = {
     question: string;
     answer: string;
@@ -21,90 +17,77 @@ export const faqs: FAQItem[] = [
     {
         question: 'What does Strucureo Build offer?',
         answer:
-            'Strucureo Build delivers custom software development, AI chatbot development, web development, ERP system development, startup MVP builds, and cloud automation. We deliver focused software for startups and small businesses in days to a few weeks, depending on scope.',
+            'Strucureo Build is our client engineering arm. We work across six capability areas: Product & Systems Engineering, Software & Infrastructure Engineering, AI & Agentic Systems Engineering, Embedded & Connected Systems, Machine Vision & Inspection, and Secure Data & AI Infrastructure.',
     },
     {
-        question: 'How fast can Strucureo build a website or software product?',
+        question: 'How long does an engineering engagement take?',
         answer:
-            'Most websites and MVPs are delivered in days to a few weeks, depending on scope. We follow a structured process: Diagnose, Design Options, Build, and Launch & Support.',
+            'There is no fixed timeline before discovery. Each engagement follows five stages: Discovery, Feasibility, Prototype, Pilot, and Production & Support. Any stage can conclude early if the evidence does not justify continuing.',
     },
     {
         question: 'Who is the founder of Strucureo?',
         answer:
-            'Strucureo was founded on February 26, 2026, by Nagaratinam S. Under his leadership as Managing Director, the team brings expertise in software engineering, business strategy, and operations.',
+            'Strucureo was founded on February 26, 2026, by Nagaratinam S, who leads the company as Managing Director.',
     },
     {
-        question: 'Does Strucureo work with international clients?',
+        question: 'Where does Strucureo work?',
         answer:
-            'Yes. Strucureo works with clients for the UAE and India, and with clients worldwide, overlapping both time zones. We operate as a remote engineering studio.',
+            'We operate as a remote engineering studio focused on high-trust enterprise and industrial engagements in the UAE and Singapore, with other markets (including India) handled case by case. We do not claim a local office in either market.',
     },
     {
         question: 'What technologies does Strucureo use?',
         answer:
-            'Strucureo builds with modern technologies including Next.js, React, TypeScript, Tailwind CSS, Three.js for 3D experiences, Supabase for backend services, and various AI/ML tools for automation and chatbot development.',
+            'We select the stack from the problem rather than the reverse. Our work spans Rust and embedded Linux, TypeScript and Next.js, Python services, relational and vector data stores, machine vision pipelines, and agent tooling built on the Model Context Protocol. A stack list is not a capability claim; the engagement scope is.',
     },
     {
-        question: 'What is the Strucureo development process?',
+        question: 'What is the Strucureo engagement path?',
         answer:
-            'We follow a 4-step structured process: (1) Diagnose — clarify the business problem, users, and success metrics. (2) Design Options — present practical solution paths with tradeoffs. (3) Build Fast — ship in focused milestones. (4) Launch & Support — deploy, monitor, and improve after go-live.',
+            'We follow five evidence-based stages: (1) Discovery — map the problem, current equipment or software environment, and constraints. (2) Feasibility — test the assumptions that decide whether the approach can work. (3) Prototype — bounded build against real conditions. (4) Pilot — limited deployment with defined measurements. (5) Production & Support — handover, operating limits, and ongoing support.',
     },
     {
-        question: 'Can Strucureo help with an existing project that has problems?',
+        question: 'Do you build hardware as well as software?',
         answer:
-            'Yes. Our Automation & Cloud Support team covers system cleanup, performance fixes, deployment automation, and operational improvements for existing products. We also offer ongoing support after launching new builds.',
+            'Where the problem crosses the hardware–software boundary, yes. Embedded Linux, device integration, gateways, and sensor or bus interfaces sit alongside our software and AI engineering. Hardware procurement, certification, and field service are agreed per engagement rather than assumed.',
     },
     {
-        question: 'Does Strucureo work with startups based in Dubai / UAE?',
-        answer: 'Yes. We are specifically structured to support businesses across Dubai, Abu Dhabi, and the wider UAE. Whether you need a local corporate website, an MVP for a DIFC-based startup, or custom operations software, our team is equipped to deliver rapidly while accommodating your timezone.',
-    },
-    {
-        question: 'Can Strucureo build software for businesses in India with local payment gateway integration (UPI, Razorpay, etc.)?',
-        answer: 'Yes. We can integrate domestic payment gateways like Razorpay, Cashfree and PayU, alongside UPI and standard gateways like Stripe.',
-    },
-    {
-        question: 'What is the typical cost of custom software development in UAE / India?',
+        question: 'Does Strucureo work with enterprises and industrial teams in the UAE and Singapore?',
         answer:
-            'Projects start from 15,000 INR (about AED 570 or USD 180), depending on scope. Every engagement starts with diagnosis and a fixed-price roadmap agreed before any code is written, so you know the cost before we build. Contact us with your requirements for a tailored quote and timeline.',
+            'Yes. Our primary focus is enterprise and industrial engagements in the UAE (Dubai, Abu Dhabi) and Singapore. We work remotely with overlapping business hours and direct engineer-to-engineer communication.',
+    },
+    {
+        question: 'How is an engagement priced?',
+        answer:
+            'Each engagement is scoped and priced on its own work. Discovery and feasibility come first, and the scope of each subsequent stage is agreed before build begins, so cost is known up front. We do not carry a website-project price floor into engineering work.',
     },
     {
         question: 'What is Strucureo?',
         answer:
-            'Strucureo is an engineering studio for the UAE and India. The name comes from "structured" plus "creative": we bring structure to complex problems and creativity to how we solve them. We start by finding the root cause of a problem, show you more than one way to solve it, and build the system you choose: custom software, process automation, AI chatbots, ERP systems, websites and MVPs. Systems carry the repeatable work. People bring the new ideas. Strucureo has three arms: Build, Labs and Industries.',
+            'Strucureo is an engineering studio for embedded and physical-world AI, production agentic operations, and secure systems. The name comes from "structured" plus "creative": we bring structure to complex technical problems and creativity to how we solve them. Systems carry the repeatable work; people bring judgement and new ideas. Strucureo has three arms: Build, Labs, and Industries.',
     },
     {
-        question: 'What problems does Strucureo solve?',
+        question: 'What kind of problems does Strucureo take on?',
         answer:
-            'Complex business problems where work is manual, scattered or repeated. We find the root cause, show you options, and build a working system.',
-    },
-    {
-        question: 'Do you only build websites, chatbots and ERP systems?',
-        answer:
-            'No. Those are some of the ways we solve problems. We also build custom software, automation and startup MVPs, and we start from the problem, not from the product.',
-    },
-    {
-        question: 'Can you move our manual work into a system?',
-        answer:
-            'Often, yes. We diagnose first, because some work is better kept with people. You see the options and trade-offs before you commit.',
+            'Problems where the cause is not obvious from the outside — a device that will not integrate cleanly, an inspection step that depends on human judgement, an AI workflow nobody can measure, or a platform that breaks under load. If the problem is simply a brochure website or commodity template, we are not the right studio for it.',
     },
     {
         question: 'How does AI fit with human work at Strucureo?',
         answer:
-            'Repeatable work belongs to systems. New ideas come from people. We build the first so people have more room for the second. We use AI and automation for repeatable work, and we keep decisions and new ideas with people.',
+            'Repeatable work belongs to systems. New ideas and high-stakes decisions stay with people. We engineer bounded, observable agentic and vision workflows with human review where uncertainty matters.',
     },
     {
-        question: 'Is Strucureo a structural engineering company?',
+        question: 'Is Strucureo a structural or civil engineering firm?',
         answer:
-            'No. Strucureo is a software and systems studio. It is not a structural or civil engineering firm.',
+            'No. Strucureo is a software, AI, and embedded systems engineering studio — not a structural or civil engineering firm.',
     },
     {
         question: 'What is the Strucureo community?',
         answer:
-            'We are starting a community around one idea: AI and systems carry repeatable work, and new ideas come from people. It is early. Tell us what you are working on through the contact form.',
+            'We are starting a community around one idea: AI and systems carry repeatable work, and new ideas come from people. Tell us what you are working on through the contact form.',
     },
     {
-        question: 'What happens after launch?',
+        question: 'What happens after handover?',
         answer:
-            'We provide ongoing support, optimization and scaling as you grow.',
+            'Every production handover includes documented interfaces, operating limits, and an agreed support path. Post-handover iteration and monitoring are scoped to the system you actually operate.',
     },
 ];
 
@@ -116,14 +99,14 @@ const breadcrumbSchema = breadcrumbList([
 ]);
 
 export const metadata: Metadata = {
-    title: 'Strucureo FAQ: Services, Process, Timelines and Pricing',
-    description: 'Frequently asked questions about working with Strucureo, an engineering studio: process, pricing, timelines and team.',
+    title: 'Strucureo FAQ: Capabilities, Engagement Path & Pricing',
+    description: 'Frequently asked questions about Strucureo, an engineering studio for embedded and physical-world AI, production agentic operations, and secure systems.',
     alternates: {
         canonical: `${SITE_URL}/faq`,
     },
     openGraph: {
-        title: 'Strucureo FAQ: Services, Process, Timelines and Pricing',
-        description: 'Frequently asked questions about working with Strucureo, an engineering studio: our process, pricing, and team.',
+        title: 'Strucureo FAQ: Capabilities, Engagement Path & Pricing',
+        description: 'Frequently asked questions about working with Strucureo across Build, Labs, and Industries in the UAE and Singapore.',
         url: `${SITE_URL}/faq`,
         siteName: 'Strucureo',
         type: 'website',
@@ -138,8 +121,8 @@ export const metadata: Metadata = {
     },
     twitter: {
         card: 'summary_large_image',
-        title: 'Strucureo FAQ: Services, Process, Timelines and Pricing',
-        description: 'Frequently asked questions about working with Strucureo, an engineering studio: our process, pricing, and team.',
+        title: 'Strucureo FAQ: Capabilities, Engagement Path & Pricing',
+        description: 'Frequently asked questions about working with Strucureo across Build, Labs, and Industries.',
     },
 };
 
@@ -165,8 +148,8 @@ export default function FAQPage() {
             <PageHero
                 eyebrow="FAQ"
                 title="Questions and answers."
-                intro="Everything you need to know about working with Strucureo — our process, pricing, and team."
-                definition="These are answers about working with Strucureo, an engineering studio for the UAE and India. They cover process, pricing, timelines and the team behind Build, Labs and Industries."
+                intro="How Strucureo scopes, engineers, and supports embedded AI, agentic operations, and secure systems."
+                definition="Answers about working with Strucureo, an engineering studio for embedded and physical-world AI, production agentic operations, and secure systems, focused on the UAE and Singapore."
             />
 
             <Section>

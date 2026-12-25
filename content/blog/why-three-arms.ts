@@ -30,7 +30,7 @@ export const whyThreeArms: Post = {
         {
             type: 'paragraph',
             segments: [
-                { text: 'Most of our client work starts the same way. A startup or a small business brings us a problem, we diagnose it, and we build the smallest system that solves it properly. The builds differ, but the underlying problems repeat: login and access control, an admin view over the same data the customer sees, a chatbot trained on the same kinds of documents, a report the owner checks every Monday morning.' },
+                { text: 'Most of our client work starts the same way. An enterprise or industrial team brings us a technical problem, we diagnose it, and we engineer the smallest system that solves it properly. The builds differ, but the underlying problems repeat: permissioned access and isolation, evaluation harnesses for agentic workflows, uncertain-case routing in machine vision, and telemetry boundaries between hardware and software.' },
             ],
         },
         {
@@ -44,7 +44,7 @@ export const whyThreeArms: Post = {
             type: 'paragraph',
             segments: [
                 { text: 'Strucureo Build', bold: true },
-                { text: ' is where client work happens: websites, AI chatbots, ERP systems and startup MVPs, delivered in days. Build meets real business problems directly, which makes it a strong source of research questions. Nothing in Labs starts from a trend report. It starts from problems clients have struggled with.' },
+                { text: ' is where client engineering happens: embedded and connected systems, production agentic operations, machine vision pipelines, and secure software and data infrastructure. Build meets real operational constraints directly, which makes it a strong source of research questions. Nothing in Labs starts from a trend report. It starts from problems clients have struggled with.' },
             ],
         },
         {

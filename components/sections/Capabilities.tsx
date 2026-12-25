@@ -4,7 +4,7 @@ import React, { useRef } from 'react';
 import { motion, useMotionValue, useSpring, useTransform } from 'framer-motion';
 import { Section } from '@/components/shared/Section';
 import { AnimatedText } from '@/components/shared/AnimatedText';
-import { Cloud, Code2, Bot, Database, Layout, Rocket } from 'lucide-react';
+import { Bot, CircuitBoard, Layers, ScanEye, Server, ShieldCheck } from 'lucide-react';
 import { useHaptic } from '@/hooks/useHaptic';
 
 const TiltCard = ({ children, className }: { children: React.ReactNode; className?: string }) => {
@@ -59,29 +59,34 @@ const TiltCard = ({ children, className }: { children: React.ReactNode; classNam
 export const Capabilities = () => {
   const capabilities = [
     {
-      title: 'Website Development',
-      desc: 'High-performance, beautiful websites that convert. We use modern frameworks to ensure speed and SEO ranking.',
-      icon: Layout
+      title: 'Product & Systems Engineering',
+      desc: 'Technical discovery, feasibility, prototyping, integration, and product development from an unclear problem to an operable system.',
+      icon: Layers
     },
     {
-      title: 'AI Chatbot Development',
-      desc: 'Custom AI chatbots trained on your data. Reduce support costs and engage customers 24/7.',
+      title: 'Software & Infrastructure Engineering',
+      desc: 'Backends, platforms, APIs, and systems architecture engineered for real load and long-term maintainability.',
+      icon: Server
+    },
+    {
+      title: 'AI & Agentic Systems Engineering',
+      desc: 'Production agentic operations with tool integration, orchestration, and evaluation harnesses so behaviour is observable and bounded.',
       icon: Bot
     },
     {
-      title: 'ERP Systems',
-      desc: 'Streamline your operations with custom ERP solutions tailored exactly to your business workflows.',
-      icon: Database
+      title: 'Embedded & Connected Systems',
+      desc: 'Embedded Linux, device integration, gateways, and hardware–software boundaries for physical-world deployments.',
+      icon: CircuitBoard
     },
     {
-      title: 'Custom Software',
-      desc: 'Solve unique business problems with bespoke software solutions built from the ground up.',
-      icon: Code2
+      title: 'Machine Vision & Inspection',
+      desc: 'Visual inspection and defect detection paired with uncertain-case routing and expert confirmation loops.',
+      icon: ScanEye
     },
     {
-      title: 'Startup MVP Development',
-      desc: 'Get your idea to market fast. Specific MVP development packages designed for speed and iteration.',
-      icon: Rocket
+      title: 'Secure Data & AI Infrastructure',
+      desc: 'Permissioned data access, isolation, policy enforcement, and threat modelling for sensitive enterprise systems.',
+      icon: ShieldCheck
     }
   ];
 
@@ -94,7 +99,7 @@ export const Capabilities = () => {
             className="text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight leading-tight"
           />
           <AnimatedText
-            text="Websites. AI. Custom Software."
+            text="Embedded AI. Agentic Operations. Secure Systems."
             className="mt-8 text-sm uppercase tracking-widest text-[#555555] max-w-xs"
             delay={0.2}
           />

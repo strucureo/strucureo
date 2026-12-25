@@ -2,22 +2,22 @@ import type { Post } from '@/lib/blog';
 
 export const deliverInDays: Post = {
     slug: 'software-in-days-not-months',
-    title: 'How we deliver software in days, not months',
-    summary: 'Speed comes from the process, not the hours: root cause first, options to choose from, one contact throughout.',
+    title: 'Why removing ambiguity speeds up systems engineering',
+    summary: 'Speed comes from disciplined discovery and feasibility before build: root cause first, honest trade-offs, and stage-gated milestones.',
     date: '2026-10-05',
-    updated: '2026-10-05',
+    updated: '2026-12-25',
     category: 'Build',
     draft: false,
     takeaways: [
-        'Speed comes from removing ambiguity early: diagnosis first, then a chosen solution path.',
-        'One dedicated contact and a shared portal keep feedback loops to hours, not weeks.',
-        'Support and handover after launch are part of every project, not an extra.',
+        'Speed comes from removing ambiguity early: discovery and feasibility before committing a build.',
+        'Direct engineer-to-engineer communication keeps feedback loops short without agency layers.',
+        'Documented operating limits and post-handover support are part of every production engagement.',
     ],
     body: [
         {
             type: 'paragraph',
             segments: [
-                { text: 'Our Build projects ship in days, not months. People sometimes hear that as a promise of long nights. It is the opposite. The speed comes from the process: we remove the ambiguity that normally stretches a project, decide early, and build only what the decision requires.' },
+                { text: 'Engineering projects rarely stall because typing code is slow. They stall because the real technical constraint was never diagnosed before the build started. We reduce wasted time by removing ambiguity in discovery and feasibility before committing to production engineering.' },
             ],
         },
         { type: 'heading', level: 2, text: 'Start from the root cause' },

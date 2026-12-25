@@ -9,7 +9,7 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint",
+    "lint": "eslint app components content lib --ext .ts,.tsx",
     "typecheck": "tsc --noEmit",
     "prebuild": "node scripts/check-placeholders.js"
   },

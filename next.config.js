@@ -9,77 +9,20 @@ const nextConfig = {
     ]
   },
   async redirects() {
+    const legacyLocales = ['en-US', 'en-AE', 'de-DE', 'ru-RU', 'en', 'de', 'ru'];
+    // Exact root matches must come before :path+ wildcards so Next.js always
+    // emits a valid non-empty Location header (e.g., /en-US -> /).
     return [
-      {
-        source: '/en-US/:path*',
-        destination: '/:path*',
-        permanent: true,
-      },
-      {
-        source: '/en-AE/:path*',
-        destination: '/:path*',
-        permanent: true,
-      },
-      {
-        source: '/de-DE/:path*',
-        destination: '/:path*',
-        permanent: true,
-      },
-      {
-        source: '/ru-RU/:path*',
-        destination: '/:path*',
-        permanent: true,
-      },
-      {
-        source: '/en/:path*',
-        destination: '/:path*',
-        permanent: true,
-      },
-      {
-        source: '/de/:path*',
-        destination: '/:path*',
-        permanent: true,
-      },
-      {
-        source: '/ru/:path*',
-        destination: '/:path*',
-        permanent: true,
-      },
-      {
-        source: '/en-US',
+      ...legacyLocales.map((locale) => ({
+        source: `/${locale}`,
         destination: '/',
         permanent: true,
-      },
-      {
-        source: '/en-AE',
-        destination: '/',
+      })),
+      ...legacyLocales.map((locale) => ({
+        source: `/${locale}/:path+`,
+        destination: '/:path+',
         permanent: true,
-      },
-      {
-        source: '/de-DE',
-        destination: '/',
-        permanent: true,
-      },
-      {
-        source: '/ru-RU',
-        destination: '/',
-        permanent: true,
-      },
-      {
-        source: '/en',
-        destination: '/',
-        permanent: true,
-      },
-      {
-        source: '/de',
-        destination: '/',
-        permanent: true,
-      },
-      {
-        source: '/ru',
-        destination: '/',
-        permanent: true,
-      }
+      })),
     ];
   }
 };

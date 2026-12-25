@@ -24,7 +24,7 @@ export const Method = () => {
     {
       num: '03',
       title: 'Engineering',
-      desc: 'You choose the best approach; we build fast.',
+      desc: 'You choose the approach; we build in evidence-based milestones.',
       icon: CodeIcon
     },
     {

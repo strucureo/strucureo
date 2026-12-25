@@ -2,21 +2,22 @@ import type { Post } from '@/lib/blog';
 
 export const mvpCost: Post = {
     slug: 'how-much-does-an-mvp-cost-in-india-and-dubai',
-    title: 'How much does an MVP cost in India and Dubai?',
-    summary: 'A straight answer on MVP cost for startups in India and the UAE: what drives the price, what a focused first version really needs, and where Strucureo starts.',
+    title: 'How to scope a technical prototype or first system build',
+    summary: 'How Strucureo scopes and prices technical prototypes and first-stage systems for teams in the UAE, Singapore, and beyond.',
     date: '2026-10-10',
+    updated: '2026-12-25',
     category: 'Build',
     draft: false,
     takeaways: [
-        'MVP cost is driven by scope and integrations, not by the agency.',
-        'A focused first version tests one core workflow, not the whole product.',
-        'At Strucureo, projects start from 15,000 INR, depending on scope.',
+        'Cost is driven by technical risk, hardware or software boundaries, and integration complexity.',
+        'A focused prototype tests the riskiest assumption under real conditions before scaling.',
+        'Each stage is scoped and priced on its own engineering work, with no website-project price floor.',
     ],
     body: [
         {
             type: 'paragraph',
             segments: [
-                { text: 'If you are planning an MVP in India or Dubai, the first question is almost always cost, and the honest answer is that it depends on scope. Below is how we think about it, and where we actually start.' },
+                { text: 'When teams scope a first build or technical prototype, the first question is almost always cost. The honest answer is that it depends on technical scope, unknowns, and operating constraints — not on a template package price.' },
             ],
         },
         {
@@ -27,58 +28,52 @@ export const mvpCost: Post = {
         {
             type: 'paragraph',
             segments: [
-                { text: 'Three things move the price more than anything else: how many core workflows the first version needs, how many third-party integrations it touches (payments, email, maps, an existing database), and how many user roles it has to handle. A single-workflow app with one login is a different project from a marketplace with buyers, sellers and payouts.' },
+                { text: 'Three things move engineering cost more than anything else: how many interfaces the system must cross (devices, sensors, APIs, databases, or agentic tools), what evaluation or verification harness is required, and what security and isolation guarantees apply.' },
             ],
         },
         {
             type: 'heading',
             level: 2,
-            text: 'A focused MVP tests one thing',
+            text: 'Test the riskiest assumption first',
         },
         {
             type: 'paragraph',
             segments: [
-                { text: 'The most common mistake we see is trying to build the whole product first. A good MVP exists to test one core workflow with real users. It does not need every feature, every role, or every integration. It needs enough for a real person to complete the job and tell you whether it is worth building further.' },
+                { text: 'The most common mistake is trying to build the entire production system before proving the core mechanism. A bounded prototype exists to test the riskiest assumption against real data and real constraints, with everything still unknown labelled clearly.' },
             ],
         },
         {
             type: 'paragraph',
             segments: [
-                { text: 'That is why we start every engagement with a diagnosis, not a price list. We work out what the first version actually has to do, then show you the options and trade-offs before any code is written.' },
-            ],
-        },
-        {
-            type: 'heading',
-            level: 2,
-            text: 'Where we start',
-        },
-        {
-            type: 'paragraph',
-            segments: [
-                { text: 'At Strucureo, projects start from 15,000 INR, depending on scope. That is a starting point for a focused build, not a fixed ceiling. Most websites and MVPs are delivered in days to a few weeks, depending on scope.' },
-            ],
-        },
-        {
-            type: 'paragraph',
-            segments: [
-                { text: 'We work with founders and small businesses across India (Chennai, Bangalore, Mumbai) and the UAE (Dubai, Abu Dhabi), overlapping both time zones.' },
+                { text: 'That is why every engagement starts with discovery and feasibility rather than a generic price list. We work out what has to be proven first, present the options and trade-offs, and agree scope before build begins.' },
             ],
         },
         {
             type: 'heading',
             level: 2,
-            text: 'How to get a real number',
+            text: 'How we price and where we focus',
         },
         {
             type: 'paragraph',
             segments: [
-                { text: 'You get a fixed-price roadmap before any code is written, so you know the cost up front. Tell us what you are building, we diagnose the root of the problem, and come back with the options. No obligation.' },
+                { text: 'Each engagement is scoped and priced on its own engineering work — discovery, feasibility, prototype, pilot, and production support. We do not carry a website-project price floor into engineering work.' },
             ],
         },
         {
             type: 'paragraph',
             segments: [
-                { text: 'If you have an MVP in mind, message us on WhatsApp and we will talk it through.' },
+                { text: 'Strucureo operates as a remote engineering studio focused on enterprise and industrial engagements in the UAE and Singapore, with other markets (including India) handled case by case.' },
+            ],
+        },
+        {
+            type: 'heading',
+            level: 2,
+            text: 'How to get a real scope',
+        },
+        {
+            type: 'paragraph',
+            segments: [
+                { text: 'Share the problem, current equipment or software environment, constraints, and timeline through the contact form or at support@strucureo.com. You get a technical read on feasibility before committing to a build.' },
             ],
         },
     ],

@@ -15,7 +15,7 @@ export function organizationNode() {
             height: 512,
         },
         description:
-            'Strucureo — the name from "structured" plus "creative" — is an engineering studio that turns complex business problems into working systems: custom software, automation, AI chatbots, ERP systems and websites for the UAE and India. Projects start from 15,000 INR.',
+            'Strucureo — the name from "structured" plus "creative" — is an engineering studio for embedded and physical-world AI, production agentic operations, and secure systems, across Build, Labs and Industries. Focused on high-trust enterprise and industrial engagements in the UAE and Singapore.',
         email: 'support@strucureo.com',
         telephone: '+919344275731',
         foundingDate: '2026-02-26',
@@ -26,23 +26,19 @@ export function organizationNode() {
         ],
         founder: [{ '@id': `${SITE_URL}/#nagaratinam` }],
         knowsAbout: [
-            'custom software',
-            'business process automation',
-            'AI chatbots',
-            'ERP systems',
-            'MVP development',
-            'websites',
+            'embedded systems engineering',
+            'physical-world AI',
+            'production agentic operations',
+            'secure data and AI infrastructure',
+            'machine vision inspection',
+            'hardware software integration',
+            'systems engineering',
         ],
         areaServed: [
             { '@type': 'Country', name: 'United Arab Emirates' },
-            { '@type': 'Country', name: 'India' },
+            { '@type': 'Country', name: 'Singapore' },
             { '@type': 'DefinedRegion', name: 'Worldwide' },
         ],
-        // contactPoint: every value here traces to brain/FACTS.md — the email
-        // is F-005 (already in this node), the markets are F-003, and the
-        // contact form is the site's own footer form (visible on every page).
-        // The full phone number is deliberately omitted: only a masked form
-        // is published, and completing it is a client decision (QUEUE_C QC-05).
         contactPoint: [
             {
                 '@type': 'ContactPoint',
@@ -52,7 +48,7 @@ export function organizationNode() {
                 availableLanguage: ['English'],
                 areaServed: [
                     { '@type': 'Country', name: 'United Arab Emirates' },
-                    { '@type': 'Country', name: 'India' },
+                    { '@type': 'Country', name: 'Singapore' },
                 ],
             },
         ],
@@ -86,19 +82,19 @@ export function armNodes() {
             id: 'build',
             name: 'Strucureo Build',
             description:
-                'Strucureo Build is the client software arm of Strucureo. It delivers websites, AI chatbots, ERP systems and startup MVPs in days to a few weeks, depending on scope.',
+                'Strucureo Build is the client engineering arm of Strucureo. It engineers embedded and connected systems, production agentic operations, machine vision workflows, and secure software and data infrastructure from discovery through production.',
         },
         {
             id: 'labs',
             name: 'Strucureo Labs',
             description:
-                'Strucureo Labs is the research arm of Strucureo. It turns repeated client problems into tested AI agents and reusable modules.',
+                'Strucureo Labs is the research arm of Strucureo. It turns repeated engineering challenges into evaluated AI agents, machine vision pipelines, embedded prototypes and reusable modules.',
         },
         {
             id: 'industries',
             name: 'Strucureo Industries',
             description:
-                'Strucureo Industries is the product arm of Strucureo. It packages proven Labs work into ready-made industry products.',
+                'Strucureo Industries is the product arm of Strucureo. It packages validated Labs work into configured industry systems, shaped with early partners.',
         },
     ];
     return arms.map((arm) => ({
@@ -110,7 +106,7 @@ export function armNodes() {
     }));
 }
 
-/** Service markup for the Build services we actually list. Pass the visible items. */
+/** Service markup for the Build capabilities we actually list. Pass the visible items. */
 export function buildServiceNodes(items: { name: string; description: string }[]) {
     return items.map((service) => ({
         '@type': 'Service',
@@ -118,7 +114,7 @@ export function buildServiceNodes(items: { name: string; description: string }[]
         provider: { '@id': ORG_ID },
         areaServed: [
             { '@type': 'Country', name: 'United Arab Emirates' },
-            { '@type': 'Country', name: 'India' },
+            { '@type': 'Country', name: 'Singapore' },
         ],
         name: service.name,
         description: service.description,

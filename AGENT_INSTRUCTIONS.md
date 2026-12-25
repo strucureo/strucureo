@@ -29,11 +29,11 @@ contract is passed to you in the prompt. Work only inside it.
 
 ## Site facts you can rely on (see brain/FACTS.md for the full ledger)
 
-- Strucureo is an engineering studio with three arms: Build (client software),
-  Labs (research), Industries (packaged products). UAE and India focus.
+- Strucureo is an **Engineering Studio for Embedded & Physical-World AI, Production Agentic Operations, and Secure Systems** with three arms: Build (client engineering), Labs (applied R&D and evaluation), and Industries (packaged systems shaped with early partners).
+- Primary focus: high-trust enterprise and industrial engagements in the UAE and Singapore. Remote studio; do not claim a local office in either market. Other markets (including India) are handled case by case.
+- Never reintroduce legacy agency positioning: no "Fast IT Services", "10-minute websites", commodity AI chatbots, template web/app packages, commodity ERPs/CRMs, or low-end pricing floors (e.g., ₹15,000 INR).
 - Brand line: "Clarity against complexity" — keep it where it already appears.
-- Voice: plain, specific, short sentences, "we" for the studio, concrete scope
-  over adjectives, no superlatives without proof, no filler.
+- Voice: plain, specific, short sentences, "we" for the studio, concrete scope over adjectives, no superlatives without proof, no filler.
 
 ## Conventions
 

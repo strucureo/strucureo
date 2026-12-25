@@ -36,7 +36,7 @@ const values = [
     {
         title: 'Structured Engineering',
         description:
-            'We follow a disciplined 4-step process — Diagnose, Design Options, Build Fast, Launch & Support — to reduce ambiguity and ship reliable systems.',
+            'We follow an evidence-based engagement path — Discovery, Feasibility, Prototype, Pilot, and Production & Support — so every stage earns the next.',
     },
     {
         title: 'Transparency',
@@ -44,26 +44,26 @@ const values = [
             'Clear scope, visible progress, and honest tradeoffs. No black boxes. You always know where your project stands.',
     },
     {
-        title: 'Speed Without Sacrifice',
+        title: 'Evidence Before Commitment',
         description:
-            'We deliver in days to a few weeks, depending on scope — without cutting corners. Fast does not mean fragile.',
+            'We test critical assumptions in feasibility and bounded prototypes before committing a production build.',
     },
     {
         title: 'Long-Term Partnership',
         description:
-            'We stay involved after launch. Support, iteration, and improvement are part of how we work.',
+            'We stay involved after handover. Documented operating limits, monitoring, and iteration are part of how we work.',
     },
 ];
 
 export const metadata: Metadata = {
-    title: 'About Strucureo: A Software & Systems Engineering Studio',
-    description: 'Strucureo is a software engineering studio. We solve complex problems at the root, let systems do repeatable work, and keep people on new ideas.',
+    title: 'About Strucureo: Embedded, AI & Secure Systems Studio',
+    description: 'Strucureo is an engineering studio for embedded and physical-world AI, production agentic operations, and secure systems — focused on the UAE and Singapore.',
     alternates: {
         canonical: `${SITE_URL}/about`,
     },
     openGraph: {
-        title: 'About Strucureo: A Software & Systems Engineering Studio',
-        description: 'Strucureo is a software engineering studio. We solve complex problems at the root, let systems do repeatable work, and keep people on new ideas.',
+        title: 'About Strucureo: Embedded, AI & Secure Systems Studio',
+        description: 'Strucureo is an engineering studio for embedded and physical-world AI, production agentic operations, and secure systems.',
         url: `${SITE_URL}/about`,
         siteName: 'Strucureo',
         type: 'website',
@@ -78,8 +78,8 @@ export const metadata: Metadata = {
     },
     twitter: {
         card: 'summary_large_image',
-        title: 'About Strucureo: A Software & Systems Engineering Studio',
-        description: 'Strucureo is a software engineering studio. We solve complex problems at the root, let systems do repeatable work, and keep people on new ideas.',
+        title: 'About Strucureo: Embedded, AI & Secure Systems Studio',
+        description: 'Strucureo is an engineering studio for embedded and physical-world AI, production agentic operations, and secure systems.',
     },
 };
 
@@ -101,11 +101,11 @@ export default function AboutPage() {
             <PageHero
                 eyebrow="About"
                 title="About Strucureo"
-                intro="Strucureo is an engineering studio that turns complex business problems into working systems: custom software, automation, AI chatbots, ERP systems and websites for the UAE and India. Strucureo is a software and systems studio. It is not a structural or civil engineering firm."
-                definition="Strucureo is an engineering studio for the UAE and India, led by Nagaratinam S. It runs three arms — Build, Labs and Industries — for startups and small businesses worldwide."
+                intro="Strucureo is an engineering studio for embedded and physical-world AI, production agentic operations, and secure systems. We diagnose the root technical problem and build around it — using hardware, software, and AI where each earns its place. Strucureo is a systems engineering studio, not a structural or civil engineering firm."
+                definition="Strucureo is a remote engineering studio led by Nagaratinam S, focused on enterprise and industrial engagements in the UAE and Singapore across three arms: Build, Labs, and Industries."
                 points={[
                     { number: 'Feb 2026', label: 'Founded' },
-                    { number: 'UAE & India', label: 'Focus, clients worldwide' },
+                    { number: 'UAE & Singapore', label: 'Primary focus, remote studio' },
                 ]}
             />
 
