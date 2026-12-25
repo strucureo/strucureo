@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
     title: 'Terms of Service | Strucureo',
-    description: 'Strucureo terms of service for custom software, AI chatbots, ERP and MVPs built by our UAE & India studio. IP, NDA, liability and governing terms.',
+    description: 'Strucureo terms of service for embedded AI, agentic operations, and secure systems engineering engagements focused on the UAE and Singapore. IP, NDA, liability and governing terms.',
     alternates: {
         canonical: 'https://www.strucureo.com/legal',
     },

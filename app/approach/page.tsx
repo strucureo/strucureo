@@ -5,12 +5,12 @@ import { AnimatedText } from '@/components/shared/AnimatedText';
 import { Section } from '@/components/shared/Section';
 
 export const metadata: Metadata = {
-    title: 'From Manual Work to a System: How Strucureo Works',
-    description: 'How Strucureo moves a business from manual, scattered work to a working system: diagnose, design options and agree a fixed-price roadmap, build, support.',
+    title: 'How Strucureo Works: Discovery to Production',
+    description: 'How Strucureo engineers embedded AI, agentic operations, and secure systems: discovery, feasibility, prototype, pilot, and production with agreed operating limits.',
     alternates: { canonical: 'https://www.strucureo.com/approach' },
     openGraph: {
-        title: 'From Manual Work to a System: How Strucureo Works',
-        description: 'Diagnose the root cause, compare options, agree a fixed-price roadmap, build in milestones, support after launch.',
+        title: 'How Strucureo Works: Discovery to Production',
+        description: 'Discovery, feasibility, prototype, pilot, and production — an evidence-based engineering path where every stage earns the next.',
         url: 'https://www.strucureo.com/approach',
         siteName: 'Strucureo',
         type: 'website',
@@ -20,23 +20,28 @@ export const metadata: Metadata = {
 const steps = [
     {
         n: '01',
-        title: 'Diagnose',
-        body: 'We find the root cause of the problem before building anything. A spreadsheet that keeps breaking is usually a symptom. We work out what is actually going wrong, so the system we build fixes the cause and not just the surface.',
+        title: 'Discovery',
+        body: 'We map the root technical problem, your current equipment or software environment, operational constraints, and what a working outcome requires before any build is scoped.',
     },
     {
         n: '02',
-        title: 'Design Options',
-        body: 'We show you more than one way to solve the problem, each with its trade-offs, and we agree a fixed-price roadmap before any code is written. You choose with the facts in front of you, not after the work has started.',
+        title: 'Feasibility',
+        body: 'We test the assumptions that decide whether the approach can work at all, compare practical options with their trade-offs, and say so plainly when an approach will not hold.',
     },
     {
         n: '03',
-        title: 'Build',
-        body: 'We build in focused milestones, so you always know where things stand. Delivery is days to a few weeks, depending on scope.',
+        title: 'Prototype',
+        body: 'A bounded build against real conditions, with the parts that remain unknown labelled as unknown rather than hidden behind a demo.',
     },
     {
         n: '04',
-        title: 'Launch & Support',
-        body: 'We support, optimize and scale after launch. Real users find what testing missed, so the weeks after launch are part of the project.',
+        title: 'Pilot',
+        body: 'Limited deployment with defined measurements, so the decision to scale into production is based on observed behaviour rather than optimism.',
+    },
+    {
+        n: '05',
+        title: 'Production & Support',
+        body: 'Engineering, handover, documented interfaces, written operating limits, and ongoing support for the system that survives the pilot.',
     },
 ];
 
@@ -48,13 +53,12 @@ export default function ApproachPage() {
                 <div className="px-6 md:px-12 lg:px-24 py-16 md:py-24 max-w-4xl">
                     <AnimatedText text="How we work" className="text-xs uppercase tracking-[0.2em] mb-6 block opacity-50" />
                     <h1 className="text-4xl md:text-6xl font-bold tracking-tighter mb-8">
-                        From manual work to a working system
+                        From unclear technical problem to a supported system
                     </h1>
                     <p className="text-xl md:text-2xl font-light text-[#6E6E6E] leading-relaxed mb-16">
-                        Strucureo moves a business from manual, scattered work to a
-                        working system in five steps: diagnose the root cause, compare
-                        options, agree a fixed-price roadmap, build in milestones, and
-                        support after launch.
+                        Strucureo runs an evidence-based engagement path in five stages:
+                        discovery, feasibility, prototype, pilot, and production support.
+                        Each stage earns the next, and scope is agreed before build starts.
                     </p>
 
                     <div className="space-y-12">
@@ -74,10 +78,10 @@ export default function ApproachPage() {
                             How to decide what to automate first
                         </h2>
                         <p className="text-lg text-[#6E6E6E] leading-relaxed max-w-2xl mb-4">
-                            Start with work that is repeated, follows clear rules, and
-                            takes time every week. Do not automate a process that nobody
-                            has defined yet; define it first. Keep people on the
-                            decisions, the exceptions and the new ideas.
+                            Start with work that is repeated, follows measurable rules, and
+                            creates operational bottlenecks every week. Define the failure
+                            modes before automating; keep people on the decisions, the
+                            exceptions, and the new ideas.
                         </p>
                     </div>
 
@@ -86,20 +90,20 @@ export default function ApproachPage() {
                             Where AI helps, and where people decide
                         </h2>
                         <p className="text-lg text-[#6E6E6E] leading-relaxed max-w-2xl">
-                            AI and automation are good at repeatable steps. People decide
-                            what is worth building, handle the cases that do not fit the
-                            rules, and have the new ideas. We design systems around that
-                            split.
+                            Bounded systems, agents, and vision models carry repeatable
+                            steps where behaviour can be evaluated. People decide what is
+                            worth building, resolve uncertain cases, and own high-stakes
+                            judgement. We engineer around that boundary.
                         </p>
                     </div>
 
                     <p className="mt-16 text-lg text-[#6E6E6E]">
-                        See our <a href="/services" className="underline underline-offset-4 hover:opacity-60">services</a>,{' '}
+                        See our <a href="/services" className="underline underline-offset-4 hover:opacity-60">Build capabilities</a>,{' '}
                         <a href="/labs" className="underline underline-offset-4 hover:opacity-60">Labs research</a> and{' '}
                         <a href="/faq" className="underline underline-offset-4 hover:opacity-60">FAQ</a>, or start a
-                        conversation below.
+                        discovery conversation below.
                     </p>
-                    <p className="mt-4 text-sm uppercase tracking-widest opacity-40">Updated 2026-10-10</p>
+                    <p className="mt-4 text-sm uppercase tracking-widest opacity-40">Updated 2026-12-25</p>
                 </div>
             </Section>
             <Contact />

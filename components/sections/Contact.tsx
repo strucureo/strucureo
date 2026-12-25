@@ -102,7 +102,7 @@ export const Contact = () => {
                   transition={{ delay: 0.8 + (i * 0.2), duration: 1 }}
                   className="border-l border-[#111111]/10 pl-6"
                 >
-                  <p className="text-lg leading-relaxed text-[#6E6E6E] mb-4 italic">"{testimonial.quote}"</p>
+                  <p className="text-lg leading-relaxed text-[#6E6E6E] mb-4 italic">&ldquo;{testimonial.quote}&rdquo;</p>
                   <div>
                     <p className="text-sm font-bold">{testimonial.author}</p>
                     <p className="text-[10px] uppercase tracking-widest text-[#555555]">{testimonial.context}</p>

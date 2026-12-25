@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { Building2, Globe, CreditCard } from 'lucide-react';
+import { Building2, Globe, ShieldCheck } from 'lucide-react';
 import { FAQAccordion } from '@/components/FAQAccordion';
 import { SiteHeader } from '@/components/shared/SiteHeader';
 import { PageHero } from '@/components/shared/PageHero';
@@ -13,29 +13,29 @@ const SITE_URL = 'https://www.strucureo.com';
 
 const faqItems = [
     {
-        question: 'Does Strucureo work with startups based in India?',
-        answer: 'Yes. We serve businesses in Chennai, Bangalore and Mumbai, and work with clients across India. We build custom software, automation and operational systems fitted to how your business runs.'
+        question: 'Does Strucureo take on engineering engagements in India?',
+        answer: 'Our primary acquisition focus is the UAE and Singapore, and we take on selected enterprise and industrial engineering engagements in India case by case through our remote studio.',
     },
     {
-        question: 'What is the typical cost of custom software development in India?',
-        answer: 'Pricing depends on scope. We work on fixed-price roadmaps agreed before any code is written, with transparent pricing. Contact us with your requirements for a tailored quote and timeline.'
+        question: 'How are engagements in India scoped and priced?',
+        answer: 'Every engagement is scoped and priced on its own engineering work after discovery and feasibility. Stage scopes are agreed before build begins, with no website-project price floors.',
     },
     {
-        question: 'Can you integrate local payment gateways like Razorpay or UPI?',
-        answer: 'Yes. We can integrate domestic payment gateways like Razorpay, Cashfree and PayU, alongside UPI and standard gateways like Stripe.'
+        question: 'What kind of systems does Strucureo Build engineer?',
+        answer: 'Across Build, we engineer Product & Systems Engineering, Software & Infrastructure Engineering, AI & Agentic Systems Engineering, Embedded & Connected Systems, Machine Vision & Inspection, and Secure Data & AI Infrastructure.',
     },
     {
-        question: 'How fast can you build and launch a product?',
-        answer: 'We prioritize speed without sacrificing quality. Most websites and operational MVPs are delivered in days to a few weeks, allowing Indian founders to go to market and test hypotheses rapidly.'
+        question: 'How long does an engagement take?',
+        answer: 'We do not quote fixed timelines before discovery. Work moves through Discovery, Feasibility, Prototype, Pilot, and Production & Support — stopping early if the evidence does not support continuing.',
     },
     {
-        question: 'What does Strucureo Build deliver in India?',
-        answer: 'Websites, AI chatbots, ERP systems and startup MVPs, delivered in days to a few weeks, depending on scope, with one dedicated contact. India specifics are covered where they count — serving Chennai, Bangalore and Mumbai, domestic gateways like Razorpay, Cashfree, PayU and UPI, and transparent fixed-price roadmaps.'
+        question: 'Do you build commodity websites or off-the-shelf software packages?',
+        answer: 'No. We do not offer brochure websites, template packages, or generic off-the-shelf software. We take on technical problems that require root-cause engineering across hardware, software, AI, and secure infrastructure.',
     },
     {
-        question: 'Do you only work with companies in Chennai?',
-        answer: 'We work with startups and small businesses across Chennai, Bangalore, Mumbai and India, through the same remote process. Write to support@strucureo.com if you need to meet and we will confirm availability.'
-    }
+        question: 'How do we start a technical discussion?',
+        answer: 'Share the problem, your current equipment or software environment, operational constraints, and target outcome via the contact form or write to support@strucureo.com.',
+    },
 ];
 
 const breadcrumbSchema = breadcrumbList([
@@ -46,22 +46,22 @@ const breadcrumbSchema = breadcrumbList([
 const faqSchema = faqPageNode(faqItems);
 
 export const metadata: Metadata = {
-        title: 'Software & Automation Studio in India | Strucureo',
-    description: 'Custom software, process automation, AI chatbots and ERP for businesses in Chennai, Bangalore and Mumbai. Fixed scope, one dedicated contact, support after launch.',
+    title: 'Embedded AI, Agentic Operations & Secure Systems | India | Strucureo',
+    description: 'Strucureo is a remote engineering studio for embedded and physical-world AI, production agentic operations, and secure systems. Primary focus: UAE and Singapore; India case by case.',
     keywords: [
         'engineering studio India',
-        'software studio Chennai',
-        'custom software development India',
-        'startup MVP development Chennai',
-        'software development company Bangalore',
-        'ERP systems India'
+        'embedded systems engineering India',
+        'physical-world AI India',
+        'production agentic operations',
+        'machine vision inspection India',
+        'secure AI infrastructure',
     ],
     alternates: {
         canonical: `${SITE_URL}/india`,
     },
     openGraph: {
-    title: 'Software & Automation Studio in India | Strucureo',
-        description: 'Custom software, process automation, AI chatbots and ERP for businesses in Chennai, Bangalore and Mumbai. Fixed scope, one dedicated contact, support after launch.',
+        title: 'Embedded AI, Agentic Operations & Secure Systems | India | Strucureo',
+        description: 'Remote engineering studio for embedded AI, agentic operations, and secure systems. Primary focus: UAE and Singapore; selected India engagements case by case.',
         url: `${SITE_URL}/india`,
         siteName: 'Strucureo',
         type: 'website',
@@ -94,27 +94,27 @@ export default function IndiaPage() {
 
             <PageHero
                 eyebrow="India"
-                title="Software and automation studio for businesses in India"
-                intro="Strucureo is an engineering studio that builds custom software, process automation, AI chatbots and ERP systems for businesses in Chennai, Bangalore and Mumbai. Every project starts with the root cause of the problem and a fixed-price roadmap."
-                definition="Strucureo is an engineering studio serving businesses in Chennai, Bangalore and Mumbai. Through Strucureo Build it delivers custom software, AI chatbots, ERP systems and MVPs in days to a few weeks, depending on scope."
+                title="Systems engineering for selected engagements in India"
+                intro="Strucureo is an engineering studio for embedded and physical-world AI, production agentic operations, and secure systems. While our primary acquisition focus is the UAE and Singapore, we take on enterprise and industrial engagements in India case by case."
+                definition="Strucureo operates remotely across Build, Labs, and Industries. Every engagement begins with discovery and feasibility before committing to build."
             />
 
             <Section>
                 {[
                     {
                         icon: Building2,
-                        title: 'Local Expertise',
-                        desc: 'With leadership based in Chennai, we understand the local business environment and engineering standards.',
+                        title: 'Case-by-Case Industrial Focus',
+                        desc: 'We take on complex systems problems involving hardware–software integration, machine vision, evaluated agents, and secure infrastructure.',
                     },
                     {
                         icon: Globe,
-                        title: 'INR Pricing',
-                        desc: 'Transparent, fixed-price contracts in Indian Rupees. No hidden fees or unexpected costs.',
+                        title: 'Stage-Gated Scoping',
+                        desc: 'Each stage — discovery, feasibility, prototype, pilot, and production — is scoped and priced on its own engineering work before build begins.',
                     },
                     {
-                        icon: CreditCard,
-                        title: 'Local Integrations',
-                        desc: 'We can integrate local payment gateways like Razorpay, Cashfree and UPI.',
+                        icon: ShieldCheck,
+                        title: 'Security & Handover Discipline',
+                        desc: 'Threat modelling, permissioned access, documented operating limits, and clear IP handover terms written into every agreement.',
                     },
                 ].map((feature, index) => (
                     <NumberedRow
@@ -134,7 +134,7 @@ export default function IndiaPage() {
                         India FAQ
                     </p>
                     <h2 className="mb-8 text-4xl font-bold tracking-tighter md:text-6xl">
-                        Common questions from our Indian clients.
+                        Common questions from teams in India.
                     </h2>
                     <FAQAccordion items={faqItems} />
                 </div>

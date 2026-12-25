@@ -22,13 +22,13 @@ export async function GET() {
 
     const body = `# Strucureo — Full Content
 
-> Strucureo is an engineering studio for the UAE and India. Build delivers custom software in days to a few weeks, depending on scope, Labs researches AI agents and reusable modules, Industries turns proven work into industry products. Serving clients globally.
+> Strucureo is an engineering studio for embedded and physical-world AI, production agentic operations, and secure systems across Build, Labs, and Industries — focused on high-trust enterprise and industrial engagements in the UAE and Singapore.
 
 ## Arms
 
-- Strucureo Build (${SITE_URL}/services): custom software for clients — websites, AI chatbots, ERP systems and startup MVPs — delivered in days to a few weeks, depending on scope.
-- Strucureo Labs (${SITE_URL}/labs): research and prototypes that turn repeated client problems into tested, reusable solutions.
-- Strucureo Industries (${SITE_URL}/industries): ready-made products for specific industries, built from proven Labs work.
+- Strucureo Build (${SITE_URL}/services): client engineering for embedded and connected systems, production agentic operations, machine vision, and secure data and software infrastructure.
+- Strucureo Labs (${SITE_URL}/labs): applied R&D turning repeated engineering problems into evaluated prototypes, agent harnesses, vision pipelines, and reusable modules.
+- Strucureo Industries (${SITE_URL}/industries): industry systems packaged from validated Labs work, shaped with early partners.
 
 ## Key pages
 
@@ -36,6 +36,7 @@ export async function GET() {
 - Services (Build): ${SITE_URL}/services
 - Labs: ${SITE_URL}/labs
 - Industries: ${SITE_URL}/industries
+- Approach: ${SITE_URL}/approach
 - UAE: ${SITE_URL}/uae
 - India: ${SITE_URL}/india
 - About: ${SITE_URL}/about
@@ -43,31 +44,32 @@ export async function GET() {
 - Blog: ${SITE_URL}/blog
 - RSS feed: ${SITE_URL}/blog/rss.xml
 
-## Services
+## Capabilities (Build)
 
-- Website Development: conversion-focused marketing sites, landing pages, Next.js builds with SEO foundations.
-- AI Chatbot Development: support bots and assistants with knowledge base setup, lead capture, human handoff.
-- ERP & Operations Systems: inventory flows, order management, role access, reporting dashboards.
-- Custom Software: internal portals, customer platforms, API integrations, admin panels.
-- Startup MVP Development: lean scope, clickable flows, launch build, iteration roadmap.
-- Automation & Cloud Support: deployment automation, CI/CD, performance fixes, monitoring basics.
+- Product & Systems Engineering: technical discovery, feasibility, prototyping, integration, and product development.
+- Software & Infrastructure Engineering: backends, platforms, APIs, systems architecture, and technical integrations.
+- AI & Agentic Systems Engineering: agent design, tool integration, orchestration, evaluations, and controlled learning workflows.
+- Embedded & Connected Systems: embedded Linux, device integration, gateways, sensor/bus interfaces, and hardware-software boundaries.
+- Machine Vision & Inspection: visual inspection, defect detection, uncertain-case routing, labelled feedback, and candidate evaluation.
+- Secure Data & AI Infrastructure: permissioned access, isolation, policy enforcement, threat modelling, and privacy-oriented architecture.
 
-## Process
+## Engagement path
 
-1. Diagnose: clarify problem, users, constraints, success metrics.
-2. Design Options: solution paths with speed/cost/complexity tradeoffs.
-3. Build Fast: focused milestones, visible scope.
-4. Launch & Support: deploy, monitor, document, improve.
+1. Discovery: map the problem, current equipment or software environment, constraints, and target outcome.
+2. Feasibility: test assumptions that decide whether the approach works before committing to a build.
+3. Prototype: bounded build against real conditions with unknowns stated plainly.
+4. Pilot: limited deployment with defined measurements and observed behaviour.
+5. Production & support: engineering, handover, operating limits, and post-handover support.
 
 ## Pricing
 
-- Fixed-price roadmap agreed before any code is written.
-- No open-ended billing. Contact for a tailored quote and timeline.
+- Each engagement is scoped and priced on its own work after discovery and feasibility.
+- Stage scopes are agreed before build begins; we do not carry a website-project price floor into engineering work.
 
-## Geo focus
+## Focus markets
 
-- UAE: Dubai, Abu Dhabi and the wider Emirates. MENA payment gateways (PayTabs, Telr, Checkout.com), timezone overlap. See ${SITE_URL}/uae.
-- India: Chennai (leadership), Bangalore, Mumbai and India. Razorpay, Cashfree, PayU, UPI integrations. See ${SITE_URL}/india.
+- Primary acquisition focus: United Arab Emirates (Dubai, Abu Dhabi) and Singapore. Remote studio; we do not claim a local office in either market. See ${SITE_URL}/uae.
+- India and other markets: handled case by case as a remote engineering studio. See ${SITE_URL}/india.
 
 ## Contact
 
