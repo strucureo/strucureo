@@ -57,7 +57,7 @@ const values = [
 
 export const metadata: Metadata = {
     title: 'About Strucureo: Embedded, AI & Secure Systems Studio',
-    description: 'Strucureo is an engineering studio for embedded and physical-world AI, production agentic operations, and secure systems — focused on the UAE and Singapore.',
+    description: 'Strucureo is a remote engineering studio for embedded and physical-world AI, production agentic operations, and secure systems, working with clients worldwide.',
     alternates: {
         canonical: `${SITE_URL}/about`,
     },
@@ -102,10 +102,10 @@ export default function AboutPage() {
                 eyebrow="About"
                 title="About Strucureo"
                 intro="Strucureo is an engineering studio for embedded and physical-world AI, production agentic operations, and secure systems. We diagnose the root technical problem and build around it — using hardware, software, and AI where each earns its place. Strucureo is a systems engineering studio, not a structural or civil engineering firm."
-                definition="Strucureo is a remote engineering studio led by Nagaratinam S, focused on enterprise and industrial engagements in the UAE and Singapore across three arms: Build, Labs, and Industries."
+                definition="Strucureo is a remote engineering studio led by Nagaratinam S, working with enterprise and industrial clients worldwide across three arms: Build, Labs, and Industries."
                 points={[
                     { number: 'Feb 2026', label: 'Founded' },
-                    { number: 'UAE & Singapore', label: 'Primary focus, remote studio' },
+                    { number: 'Worldwide', label: 'Remote engineering studio' },
                 ]}
             />
 
@@ -208,14 +208,14 @@ export default function AboutPage() {
                     </p>
                     <h2 className="text-4xl md:text-5xl font-bold tracking-tighter mt-12 mb-6">Where we work</h2>
                     <p className="text-lg text-[#6E6E6E] leading-relaxed">
-                        Our primary focus is the UAE (Dubai, Abu Dhabi) and Singapore, operated remotely with overlapping business hours. Other markets (including India) are handled case by case, and we do not claim a local office in either market.
+                        We are a remote engineering studio working with clients worldwide, across North America, Europe, the Middle East and APAC, with overlapping business hours and direct engineer-to-engineer communication.
                     </p>
                     <p className="mt-8 text-lg text-[#6E6E6E]">
                         See <a href="/approach" className="underline underline-offset-4 hover:opacity-60">how we work</a>, the{' '}
                         <a href="/community" className="underline underline-offset-4 hover:opacity-60">community</a> we are starting, and our{' '}
                         <a href="/faq" className="underline underline-offset-4 hover:opacity-60">FAQ</a>.
                     </p>
-                    <p className="mt-4 text-sm uppercase tracking-widest opacity-40">Updated 2026-12-25</p>
+                    <p className="mt-4 text-sm uppercase tracking-widest opacity-40">Updated 2026-12-29</p>
                 </div>
             </Section>
 

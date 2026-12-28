@@ -66,7 +66,7 @@ export default function BlogIndexPage() {
                 eyebrow="Blog"
                 title="Notes from the studio"
                 intro="Notes from our engineering studio: what we learn building software, researching ideas and shipping industry products."
-                definition="Notes from Strucureo, an engineering studio for embedded and physical-world AI, production agentic operations, and secure systems, focused on the UAE and Singapore."
+                definition="Notes from Strucureo, a remote engineering studio for embedded and physical-world AI, production agentic operations, and secure systems, working with clients worldwide."
             />
 
             {posts.length === 0 ? (

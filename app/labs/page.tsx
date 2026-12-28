@@ -123,17 +123,17 @@ const faqItems = [
 export const metadata: Metadata = {
     title: 'Frontier AI, Vision & Systems R&D Studio | Strucureo Labs',
     description:
-        'Strucureo Labs engineers frontier AI agent evaluation, machine vision inspection, and secure systems prototypes for UAE and Singapore. Empirical limits stated.',
+        'Strucureo Labs engineers frontier AI agent evaluation, machine vision inspection, and secure systems prototypes for clients worldwide. Empirical limits stated.',
     keywords: [
         'Strucureo Labs',
         'frontier AI research studio',
         'AI agent evaluation',
         'machine vision research',
-        'machine vision inspection UAE',
+        'machine vision inspection',
         'secure data infrastructure',
         'embedded systems prototypes',
         'engineering studio research',
-        'applied R&D Singapore',
+        'applied R&D',
     ],
     alternates: {
         canonical: `${SITE_URL}/labs`,
@@ -177,8 +177,7 @@ export default function LabsPage() {
             url: SITE_URL,
         },
         areaServed: [
-            { '@type': 'Country', name: 'United Arab Emirates' },
-            { '@type': 'Country', name: 'Singapore' },
+            { '@type': 'DefinedRegion', name: 'Worldwide' },
         ],
     };
 
@@ -203,7 +202,7 @@ export default function LabsPage() {
                 eyebrow="Strucureo Labs"
                 title="Strucureo Labs: research on problems that repeat"
                 intro="Strucureo Labs studies the technical problems that keep coming back in client work, and turns them into tested prototypes, evaluated agent systems and reusable modules. What works returns to Build with its limits documented."
-                definition="Strucureo Labs is the research arm of Strucureo, an engineering studio working with companies in the UAE, Singapore and beyond. It turns problems that repeat across client work into tested prototypes and reusable modules."
+                definition="Strucureo Labs is the research arm of Strucureo, a remote engineering studio working with clients worldwide. It turns problems that repeat across client work into tested prototypes and reusable modules."
                 points={[
                     { number: '01', label: 'Driven by client work' },
                     { number: '02', label: 'Tested against real conditions' },

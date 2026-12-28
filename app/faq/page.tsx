@@ -17,7 +17,7 @@ export const faqs: FAQItem[] = [
     {
         question: 'What does Strucureo Build offer?',
         answer:
-            'Strucureo Build is our client engineering arm. We work across six capability areas: Product & Systems Engineering, Software & Infrastructure Engineering, AI & Agentic Systems Engineering, Embedded & Connected Systems, Machine Vision & Inspection, and Secure Data & AI Infrastructure.',
+            'Strucureo Build is our client engineering arm. We work across six capability areas: Systems Engineering, Embedded & Connected Systems, AI & Agent Systems, Machine Vision, Secure Infrastructure, and Software & Platforms.',
     },
     {
         question: 'How long does an engineering engagement take?',
@@ -32,7 +32,7 @@ export const faqs: FAQItem[] = [
     {
         question: 'Where does Strucureo work?',
         answer:
-            'We operate as a remote engineering studio focused on high-trust enterprise and industrial engagements in the UAE and Singapore, with other markets (including India) handled case by case. We do not claim a local office in either market.',
+            'We are a remote engineering studio working with clients worldwide, across North America, Europe, the Middle East and APAC.',
     },
     {
         question: 'What technologies does Strucureo use?',
@@ -50,9 +50,9 @@ export const faqs: FAQItem[] = [
             'Where the problem crosses the hardware–software boundary, yes. Embedded Linux, device integration, gateways, and sensor or bus interfaces sit alongside our software and AI engineering. Hardware procurement, certification, and field service are agreed per engagement rather than assumed.',
     },
     {
-        question: 'Does Strucureo work with enterprises and industrial teams in the UAE and Singapore?',
+        question: 'Does Strucureo work with international enterprise and industrial teams?',
         answer:
-            'Yes. Our primary focus is enterprise and industrial engagements in the UAE (Dubai, Abu Dhabi) and Singapore. We work remotely with overlapping business hours and direct engineer-to-engineer communication.',
+            'Yes. We are a remote engineering studio working with enterprise and industrial teams worldwide — across North America, Europe, the Middle East and APAC — with overlapping business hours and direct engineer-to-engineer communication.',
     },
     {
         question: 'How is an engagement priced?',
@@ -106,7 +106,7 @@ export const metadata: Metadata = {
     },
     openGraph: {
         title: 'Strucureo FAQ: Capabilities, Engagement Path & Pricing',
-        description: 'Frequently asked questions about working with Strucureo across Build, Labs, and Industries in the UAE and Singapore.',
+        description: 'Frequently asked questions about working with Strucureo across Build, Labs, and Industries worldwide.',
         url: `${SITE_URL}/faq`,
         siteName: 'Strucureo',
         type: 'website',
@@ -149,7 +149,7 @@ export default function FAQPage() {
                 eyebrow="FAQ"
                 title="Questions and answers."
                 intro="How Strucureo scopes, engineers, and supports embedded AI, agentic operations, and secure systems."
-                definition="Answers about working with Strucureo, an engineering studio for embedded and physical-world AI, production agentic operations, and secure systems, focused on the UAE and Singapore."
+                definition="Answers about working with Strucureo, a remote engineering studio for embedded and physical-world AI, production agentic operations, and secure systems, working with clients worldwide."
             />
 
             <Section>

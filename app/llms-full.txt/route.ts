@@ -22,7 +22,7 @@ export async function GET() {
 
     const body = `# Strucureo — Full Content
 
-> Strucureo is an engineering studio for embedded and physical-world AI, production agentic operations, and secure systems across Build, Labs, and Industries — focused on high-trust enterprise and industrial engagements in the UAE and Singapore.
+> Strucureo is a remote engineering studio for embedded and physical-world AI, production agentic operations, and secure systems across Build, Labs, and Industries, working with clients worldwide.
 
 ## Arms
 
@@ -46,12 +46,12 @@ export async function GET() {
 
 ## Capabilities (Build)
 
-- Product & Systems Engineering: technical discovery, feasibility, prototyping, integration, and product development.
-- Software & Infrastructure Engineering: backends, platforms, APIs, systems architecture, and technical integrations.
-- AI & Agentic Systems Engineering: agent design, tool integration, orchestration, evaluations, and controlled learning workflows.
+- Systems Engineering: technical discovery, feasibility, prototyping, integration, and product development.
+- Software & Platforms: backends, platforms, APIs, systems architecture, and technical integrations.
+- AI & Agent Systems: agent design, tool integration, orchestration, evaluations, and controlled learning workflows.
 - Embedded & Connected Systems: embedded Linux, device integration, gateways, sensor/bus interfaces, and hardware-software boundaries.
-- Machine Vision & Inspection: visual inspection, defect detection, uncertain-case routing, labelled feedback, and candidate evaluation.
-- Secure Data & AI Infrastructure: permissioned access, isolation, policy enforcement, threat modelling, and privacy-oriented architecture.
+- Machine Vision: visual inspection, defect detection, uncertain-case routing, labelled feedback, and candidate evaluation.
+- Secure Infrastructure: permissioned access, isolation, policy enforcement, threat modelling, and privacy-oriented architecture.
 
 ## Engagement path
 
@@ -66,10 +66,9 @@ export async function GET() {
 - Each engagement is scoped and priced on its own work after discovery and feasibility.
 - Stage scopes are agreed before build begins; we do not carry a website-project price floor into engineering work.
 
-## Focus markets
+## Markets
 
-- Primary acquisition focus: United Arab Emirates (Dubai, Abu Dhabi) and Singapore. Remote studio; we do not claim a local office in either market. See ${SITE_URL}/uae.
-- India and other markets: handled case by case as a remote engineering studio. See ${SITE_URL}/india.
+- Remote engineering studio working with clients worldwide, across North America, Europe, the Middle East and APAC.
 
 ## Contact
 

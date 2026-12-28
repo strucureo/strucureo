@@ -23,14 +23,13 @@ import { NextResponse } from 'next/server';
  * name, email or message, which stay in the mail the form sends.
  */
 
-const VALID_SOURCES = new Set(['form', 'whatsapp', 'phone', 'email', 'chatbot']);
+const VALID_SOURCES = new Set(['form', 'whatsapp', 'phone', 'email']);
 
 const SOURCE_LABEL: Record<string, string> = {
     form: 'Contact form submit',
     whatsapp: 'WhatsApp click',
     phone: 'Phone click',
     email: 'Email click',
-    chatbot: 'Chatbot hand-off',
 };
 
 function escapeHtml(s: string): string {

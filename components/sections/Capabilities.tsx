@@ -59,17 +59,17 @@ const TiltCard = ({ children, className }: { children: React.ReactNode; classNam
 export const Capabilities = () => {
   const capabilities = [
     {
-      title: 'Product & Systems Engineering',
+      title: 'Systems Engineering',
       desc: 'Technical discovery, feasibility, prototyping, integration, and product development from an unclear problem to an operable system.',
       icon: Layers
     },
     {
-      title: 'Software & Infrastructure Engineering',
+      title: 'Software & Platforms',
       desc: 'Backends, platforms, APIs, and systems architecture engineered for real load and long-term maintainability.',
       icon: Server
     },
     {
-      title: 'AI & Agentic Systems Engineering',
+      title: 'AI & Agent Systems',
       desc: 'Production agentic operations with tool integration, orchestration, and evaluation harnesses so behaviour is observable and bounded.',
       icon: Bot
     },
@@ -79,12 +79,12 @@ export const Capabilities = () => {
       icon: CircuitBoard
     },
     {
-      title: 'Machine Vision & Inspection',
+      title: 'Machine Vision',
       desc: 'Visual inspection and defect detection paired with uncertain-case routing and expert confirmation loops.',
       icon: ScanEye
     },
     {
-      title: 'Secure Data & AI Infrastructure',
+      title: 'Secure Infrastructure',
       desc: 'Permissioned data access, isolation, policy enforcement, and threat modelling for sensitive enterprise systems.',
       icon: ShieldCheck
     }

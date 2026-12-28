@@ -218,12 +218,10 @@ export const Contact = () => {
           </span>
         </div>
         <div className="flex flex-wrap gap-x-6 gap-y-2 text-xs font-mono uppercase tracking-widest pb-2 md:pb-0 text-[#111111] justify-start md:justify-end">
-          <span className="text-[#555555]">© {new Date().getFullYear()}</span>
+          <span className="text-[#555555]">© {new Date().getFullYear()} Strucureo</span>
           <a href="/services" className="font-bold border-b border-[#111111] pb-0.5 hover:opacity-50 transition-opacity">Services</a>
           <a href="/labs" className="font-bold border-b border-[#111111] pb-0.5 hover:opacity-50 transition-opacity">Labs</a>
           <a href="/industries" className="font-bold border-b border-[#111111] pb-0.5 hover:opacity-50 transition-opacity">Industries</a>
-          <a href="/uae" className="font-bold border-b border-[#111111] pb-0.5 hover:opacity-50 transition-opacity">UAE</a>
-          <a href="/india" className="font-bold border-b border-[#111111] pb-0.5 hover:opacity-50 transition-opacity">India</a>
           <a href="/faq" className="font-bold border-b border-[#111111] pb-0.5 hover:opacity-50 transition-opacity">FAQ</a>
           <a href="/blog" className="font-bold border-b border-[#111111] pb-0.5 hover:opacity-50 transition-opacity">Blog</a>
           <a href="/about" className="font-bold border-b border-[#111111] pb-0.5 hover:opacity-50 transition-opacity">About</a>

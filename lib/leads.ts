@@ -12,7 +12,7 @@
  * still happens (the helpers never block or throw into the click handler).
  */
 
-export type LeadSource = 'form' | 'whatsapp' | 'phone' | 'email' | 'chatbot';
+export type LeadSource = 'form' | 'whatsapp' | 'phone' | 'email';
 
 export interface LeadEvent {
     ts: string;

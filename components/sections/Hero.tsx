@@ -17,7 +17,6 @@ export const Hero = () => {
     { label: 'Build', href: '/services' },
     { label: 'Labs', href: '/labs' },
     { label: 'Industries', href: '/industries' },
-    { label: 'UAE', href: '/uae' },
     { label: 'FAQ', href: '/faq' },
     { label: 'Blog', href: '/blog' },
     { label: 'Work', href: 'https://portfolio.strucureo.com' },
@@ -146,9 +145,12 @@ export const Hero = () => {
               }}
               className="block text-5xl md:text-7xl lg:text-8xl font-bold leading-[0.9] text-[#111111]"
             >
-              <span className="block">Complex problems in.</span>
-              <span className="block">Working systems out.</span>
+              <span className="block">Clarity against</span>
+              <span className="block">complexity.</span>
             </motion.h1>
+            <p className="mt-4 text-xl md:text-2xl font-medium tracking-tight text-[#111111]">
+              Complex problems in. Working systems out.
+            </p>
 
             {/* Answer-first line (E1), names Strucureo and what it does. F-01/F-02 */}
             <p className="mt-6 text-lg md:text-xl font-light text-[#6E6E6E] max-w-3xl leading-relaxed">

@@ -2,7 +2,7 @@ import { getAllPosts } from '@/lib/blog';
 
 const SITE_URL = 'https://www.strucureo.com';
 const SITE_TITLE = 'Strucureo | Engineering Studio for Embedded, AI & Secure Systems';
-const SITE_DESCRIPTION = 'Strucureo is an engineering studio for embedded and physical-world AI, production agentic operations, and secure systems across Build, Labs, and Industries. Focused on enterprise and industrial engagements in the UAE and Singapore.';
+const SITE_DESCRIPTION = 'Strucureo is a remote engineering studio for embedded and physical-world AI, production agentic operations, and secure systems across Build, Labs, and Industries, working with clients worldwide.';
 
 function escapeXml(value: string): string {
     return value

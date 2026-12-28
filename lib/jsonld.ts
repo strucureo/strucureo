@@ -15,7 +15,7 @@ export function organizationNode() {
             height: 512,
         },
         description:
-            'Strucureo — the name from "structured" plus "creative" — is an engineering studio for embedded and physical-world AI, production agentic operations, and secure systems, across Build, Labs and Industries. Focused on high-trust enterprise and industrial engagements in the UAE and Singapore.',
+            'Strucureo — the name from "structured" plus "creative" — is a remote engineering studio for embedded and physical-world AI, production agentic operations, and secure systems, across Build, Labs and Industries, working with clients worldwide.',
         email: 'support@strucureo.com',
         telephone: '+919344275731',
         foundingDate: '2026-02-26',
@@ -35,8 +35,6 @@ export function organizationNode() {
             'systems engineering',
         ],
         areaServed: [
-            { '@type': 'Country', name: 'United Arab Emirates' },
-            { '@type': 'Country', name: 'Singapore' },
             { '@type': 'DefinedRegion', name: 'Worldwide' },
         ],
         contactPoint: [
@@ -47,8 +45,7 @@ export function organizationNode() {
                 url: `${SITE_URL}/#contact`,
                 availableLanguage: ['English'],
                 areaServed: [
-                    { '@type': 'Country', name: 'United Arab Emirates' },
-                    { '@type': 'Country', name: 'Singapore' },
+                    { '@type': 'DefinedRegion', name: 'Worldwide' },
                 ],
             },
         ],
@@ -113,8 +110,7 @@ export function buildServiceNodes(items: { name: string; description: string }[]
         serviceType: service.name,
         provider: { '@id': ORG_ID },
         areaServed: [
-            { '@type': 'Country', name: 'United Arab Emirates' },
-            { '@type': 'Country', name: 'Singapore' },
+            { '@type': 'DefinedRegion', name: 'Worldwide' },
         ],
         name: service.name,
         description: service.description,

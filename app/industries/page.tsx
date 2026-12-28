@@ -171,7 +171,7 @@ export default function IndustriesPage() {
                 eyebrow="Strucureo Industries"
                 title="Industry products, shaped with early partners."
                 intro="Strucureo Industries packages work that has already proven itself into products for specific industries. The first is industrial visual inspection, and it is still being shaped — we label maturity rather than implying a finished deployment."
-                definition="Strucureo Industries is the product arm of Strucureo, an engineering studio working with companies in the UAE, Singapore and beyond. It packages validated Labs work into industry products."
+                definition="Strucureo Industries is the product arm of Strucureo, a remote engineering studio working with clients worldwide. It packages validated Labs work into industry products."
                 points={[
                     { number: '01', label: 'Validated in Labs first' },
                     { number: '02', label: 'Configured to your team' },

@@ -40,21 +40,21 @@ type Service = {
  */
 const services: Service[] = [
     {
-        title: 'Product & Systems Engineering',
+        title: 'Systems Engineering',
         description:
             'Technical discovery, feasibility, prototyping, integration and product development — one path from an unclear problem to something you can operate.',
         includes: ['Discovery', 'Feasibility', 'Prototyping', 'Integration', 'Product development'],
         icon: Layers,
     },
     {
-        title: 'Software & Infrastructure Engineering',
+        title: 'Software & Platforms',
         description:
             'Backends, platforms, APIs and systems architecture, designed for the load and the change the system will actually meet.',
         includes: ['Backend systems', 'APIs', 'Platform architecture', 'Technical integrations', 'Infrastructure'],
         icon: Server,
     },
     {
-        title: 'AI & Agentic Systems Engineering',
+        title: 'AI & Agent Systems',
         description:
             'Agents, orchestration and tool integration, built so behaviour is observed, bounded and reviewable rather than assumed.',
         includes: ['Agent design', 'Tool integration', 'Orchestration', 'Evaluations', 'Controlled learning workflows'],
@@ -68,14 +68,14 @@ const services: Service[] = [
         icon: CircuitBoard,
     },
     {
-        title: 'Machine Vision & Inspection',
+        title: 'Machine Vision',
         description:
             'Visual inspection and defect detection, with the feedback loop that shows whether the system is actually working on your line.',
         includes: ['Visual inspection', 'Defect detection', 'Labelled feedback', 'Candidate evaluation', 'Controlled deployment'],
         icon: ScanEye,
     },
     {
-        title: 'Secure Data & AI Infrastructure',
+        title: 'Secure Infrastructure',
         description:
             'Permissioned data access, isolation, policy enforcement and privacy-oriented architecture for systems that hold sensitive data.',
         includes: ['Permissioned access', 'Isolation', 'Policy enforcement', 'Threat modelling', 'Privacy-oriented design'],
@@ -84,12 +84,12 @@ const services: Service[] = [
 ];
 
 const serviceAnchors: Record<string, string> = {
-    'Product & Systems Engineering': 'product-systems',
-    'Software & Infrastructure Engineering': 'software-infrastructure',
-    'AI & Agentic Systems Engineering': 'ai-agentic',
+    'Systems Engineering': 'product-systems',
+    'Software & Platforms': 'software-infrastructure',
+    'AI & Agent Systems': 'ai-agentic',
     'Embedded & Connected Systems': 'embedded',
-    'Machine Vision & Inspection': 'machine-vision',
-    'Secure Data & AI Infrastructure': 'secure-data',
+    'Machine Vision': 'machine-vision',
+    'Secure Infrastructure': 'secure-data',
 };
 
 /**
@@ -168,7 +168,7 @@ const faqItems = [
     {
         question: 'Does Strucureo work with international clients?',
         answer:
-            'Yes. We are a remote engineering studio and our current acquisition focus is the UAE and Singapore, with clients elsewhere handled case by case. We do not claim an office or a local presence in either market.',
+            'Yes. We are a remote engineering studio working with clients worldwide, across North America, Europe, the Middle East and APAC.',
     },
     {
         question: 'Who is the founder of Strucureo?',
@@ -234,15 +234,15 @@ const breadcrumbSchema = breadcrumbList([
 export const metadata: Metadata = {
     title: 'Custom Systems & Software Engineering Services | Strucureo',
     description:
-        'Strucureo Build engineers bespoke software, AI systems, embedded IoT and infrastructure for companies in the UAE and Singapore. Scope agreed before build.',
+        'Strucureo Build engineers bespoke software, AI systems, embedded IoT and secure infrastructure for clients worldwide. Scope agreed before build.',
     keywords: [
         'engineering services studio',
-        'custom software engineering UAE',
+        'custom software engineering',
         'embedded systems engineering',
         'AI agentic systems engineering',
         'machine vision inspection',
         'secure data infrastructure',
-        'systems engineering Singapore',
+        'systems engineering',
         'hardware software integration',
         'technical discovery study',
     ],
@@ -252,7 +252,7 @@ export const metadata: Metadata = {
     openGraph: {
         title: 'Custom Systems & Software Engineering Services | Strucureo',
         description:
-            'We engineer solutions and products around real technical problems — using hardware, software and AI where it adds value. UAE, Singapore and beyond.',
+            'We engineer solutions and products around real technical problems — using hardware, software and AI where it adds value. Remote engineering studio working worldwide.',
         url: `${SITE_URL}/services`,
         siteName: 'Strucureo',
         type: 'website',
@@ -296,7 +296,7 @@ export default function ServicesPage() {
                 eyebrow="Strucureo Build"
                 title="Engineering for problems that do not fit a product catalogue"
                 intro="Strucureo Build is client engineering. We diagnose the technical problem, then design and build the system around it — hardware, software and AI where each one earns its place, and nothing added because it is fashionable."
-                definition="Strucureo Build is the client engineering arm of Strucureo, an engineering studio working with companies in the UAE, Singapore and beyond. Engagements begin with technical discovery and a scoped plan agreed before build."
+                definition="Strucureo Build is the client engineering arm of Strucureo, a remote engineering studio working with clients worldwide. Engagements begin with technical discovery and a scoped plan agreed before build."
                 points={[
                     { number: '01', label: 'Discovery before build' },
                     { number: '02', label: 'Hardware, software and AI in one system' },

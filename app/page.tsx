@@ -15,14 +15,14 @@ export const metadata: Metadata = {
         default: 'Strucureo: Engineering Studio for Embedded, AI & Secure Systems',
         template: '%s | Strucureo'
     },
-    description: 'We engineer solutions and products around real technical problems — using hardware, software and AI where it adds value. Embedded, AI infrastructure and secure systems engineering, focused on the UAE and Singapore.',
+    description: 'We engineer solutions and products around real technical problems — using hardware, software and AI where it adds value. Embedded, AI infrastructure and secure systems engineering for clients worldwide.',
     keywords: [
-        'engineering studio UAE',
+        'engineering studio',
         'embedded systems engineering',
         'AI infrastructure engineering',
         'secure systems engineering',
         'machine vision inspection',
-        'systems engineering Singapore',
+        'systems engineering',
         'hardware software integration',
         'technical feasibility study',
     ],
@@ -69,7 +69,7 @@ export default function Home() {
     const homeFaqs = [
         {
             question: 'What does Strucureo do?',
-            answer: 'Strucureo is an engineering studio. We diagnose a technical problem, then design and build the system around it: product and systems engineering, software and infrastructure, AI and agentic systems, embedded and connected devices, machine vision, and secure data infrastructure. Hardware, software and AI are used where each one earns its place.',
+            answer: 'Strucureo is an engineering studio. We diagnose a technical problem, then design and build the system around it: systems engineering, software and platforms, AI and agent systems, embedded and connected systems, machine vision, and secure infrastructure. Hardware, software and AI are used where each one earns its place.',
         },
         {
             question: 'What kind of problems does Strucureo take on?',
@@ -81,7 +81,7 @@ export default function Home() {
         },
         {
             question: 'Where does Strucureo work?',
-            answer: 'We are a remote engineering studio, and our current acquisition focus is the UAE and Singapore, with other markets handled case by case. We do not have an office or a local presence in either market, and we do not claim one.',
+            answer: 'We are a remote engineering studio working with clients worldwide, across North America, Europe, the Middle East and APAC.',
         },
         {
             question: 'How is an engagement priced?',
@@ -123,7 +123,7 @@ export default function Home() {
                     </h2>
                     <FAQAccordion items={homeFaqs} />
                     <p className="mt-8 text-lg text-[#6E6E6E]">
-                        More answers on our <a href="/faq" className="underline underline-offset-4 hover:opacity-60">FAQ page</a>, <a href="/services" className="underline underline-offset-4 hover:opacity-60">services</a>, <a href="/uae" className="underline underline-offset-4 hover:opacity-60">UAE</a> and <a href="/india" className="underline underline-offset-4 hover:opacity-60">India</a> pages.
+                        More answers on our <a href="/faq" className="underline underline-offset-4 hover:opacity-60">FAQ page</a> and <a href="/services" className="underline underline-offset-4 hover:opacity-60">services</a> page.
                     </p>
                 </div>
             </section>
