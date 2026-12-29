@@ -62,7 +62,7 @@ export const mvpCost: Post = {
         {
             type: 'paragraph',
             segments: [
-                { text: 'Strucureo operates as a remote engineering studio focused on enterprise and industrial engagements in the UAE and Singapore, with other markets (including India) handled case by case.' },
+                { text: 'Strucureo is a remote engineering studio working with clients worldwide, across North America, Europe, the Middle East and APAC.' },
             ],
         },
         {

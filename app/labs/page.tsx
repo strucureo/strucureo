@@ -37,14 +37,14 @@ const focusAreas: FocusArea[] = [
         icon: Bot,
     },
     {
-        title: 'Machine vision & inspection',
+        title: 'Machine Vision',
         description:
             'Visual inspection and defect detection, including the expert-confirmation loop that turns uncertain cases into usable labelled data.',
         includes: ['Defect detection', 'Uncertain-case routing', 'Expert confirmation', 'Candidate evaluation'],
         icon: ScanEye,
     },
     {
-        title: 'Secure data & AI infrastructure',
+        title: 'Secure Infrastructure',
         description:
             'Permissioned access, isolation and policy enforcement for systems that hold sensitive data, where the threat model comes before the feature.',
         includes: ['Threat modelling', 'Permission checks', 'Isolation', 'Output controls'],

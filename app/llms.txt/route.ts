@@ -50,7 +50,7 @@ A fuller version of this document is available at ${SITE_URL}/llms-full.txt.
 
 ## Markets
 
-- Remote engineering studio working with clients worldwide, across North America, Europe, the Middle East and APAC.
+- Strucureo is a remote engineering studio working with clients worldwide, across North America, Europe, the Middle East and APAC.
 
 ## Contact
 

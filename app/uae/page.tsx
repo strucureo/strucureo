@@ -26,7 +26,7 @@ const uaeCapabilities = [
         icon: CircuitBoard,
     },
     {
-        title: 'Production Agentic Operations',
+        title: 'AI & Agent Systems',
         description:
             'Bounded AI agents, orchestration, and tool integrations built with evaluation harnesses so operational behaviour is observed, measurable, and reviewable.',
         includes: [
@@ -38,7 +38,7 @@ const uaeCapabilities = [
         icon: Bot,
     },
     {
-        title: 'Machine Vision & Inspection',
+        title: 'Machine Vision',
         description:
             'Visual inspection and defect detection pipelines paired with uncertain-case routing and expert confirmation loops.',
         includes: [
@@ -50,7 +50,7 @@ const uaeCapabilities = [
         icon: ScanEye,
     },
     {
-        title: 'Secure Data & Software Infrastructure',
+        title: 'Secure Infrastructure',
         description:
             'Permissioned data access, isolation, policy enforcement, backends, and APIs designed for enterprise reliability and sensitive workloads.',
         includes: [
@@ -66,7 +66,7 @@ const uaeCapabilities = [
 const faqItems = [
     {
         question: 'Does Strucureo work with enterprises and industrial teams in the UAE?',
-        answer: 'Yes. The UAE — alongside Singapore — is our primary focus for enterprise and industrial engagements across embedded AI, agentic operations, machine vision, and secure systems. We work remotely with overlapping Gulf Standard Time (GST) hours and do not claim a local office in the UAE.',
+        answer: 'Yes. We work with UAE companies remotely as part of our worldwide practice. Strucureo is a remote engineering studio working with clients worldwide, across North America, Europe, the Middle East and APAC. We collaborate with overlapping Gulf Standard Time (GST) hours and do not claim a local office in the UAE.',
     },
     {
         question: 'How are UAE engagements scoped and priced?',
@@ -110,7 +110,7 @@ const serviceSchema = {
 export const metadata: Metadata = {
     title: 'Embedded AI, Agentic Operations & Secure Systems in the UAE | Strucureo',
     description:
-        'Remote engineering studio for embedded and physical-world AI, production agentic operations, machine vision, and secure systems for UAE enterprise and industrial teams.',
+        'We work with UAE companies remotely as part of our worldwide practice. Strucureo is a remote engineering studio working with clients worldwide, across North America, Europe, the Middle East and APAC.',
     keywords: [
         'engineering studio UAE',
         'embedded systems engineering Dubai',
@@ -126,7 +126,7 @@ export const metadata: Metadata = {
     openGraph: {
         title: 'Embedded AI, Agentic Operations & Secure Systems in the UAE | Strucureo',
         description:
-            'Engineering studio for embedded AI, agentic operations, machine vision, and secure systems supporting UAE enterprise and industrial teams.',
+            'We work with UAE companies remotely as part of our worldwide practice across embedded systems, AI & Agent Systems, Machine Vision, and Secure Infrastructure.',
         url: `${SITE_URL}/uae`,
         siteName: 'Strucureo',
         type: 'website',
@@ -165,7 +165,7 @@ export default function UAEPage() {
                 eyebrow="United Arab Emirates"
                 title="Embedded AI, agentic operations, and secure systems for the UAE"
                 intro="Strucureo works remotely with enterprise and industrial teams across Dubai, Abu Dhabi, and the wider Emirates — engineering hardware–software systems, evaluated AI agents, machine vision pipelines, and secure infrastructure."
-                definition="Strucureo is a remote engineering studio focused on the UAE and Singapore. We do not claim a local office in the UAE; every engagement begins with discovery and feasibility before build."
+                definition="We work with UAE companies remotely as part of our worldwide practice. Strucureo is a remote engineering studio working with clients worldwide, across North America, Europe, the Middle East and APAC. We do not claim a local office in the UAE; every engagement begins with discovery and feasibility before build."
                 points={[
                     { number: '01', label: 'Discovery & feasibility before build' },
                     { number: '02', label: 'Gulf Standard Time (GST) overlap' },

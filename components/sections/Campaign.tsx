@@ -1,5 +1,6 @@
 import { Section } from '@/components/shared/Section';
 import { AnimatedText } from '@/components/shared/AnimatedText';
+import { SERVICES } from '@/lib/services';
 
 /**
  * Homepage campaign sections (owner brief 2026-10-10, F-owner-01/02/03).
@@ -70,15 +71,6 @@ export const SystemsForWork = () => (
   </Section>
 );
 
-const buildItems = [
-  { label: 'Product & systems', anchor: '#product-systems' },
-  { label: 'Software & infrastructure', anchor: '#software-infrastructure' },
-  { label: 'AI & agentic systems', anchor: '#ai-agentic' },
-  { label: 'Embedded & connected', anchor: '#embedded' },
-  { label: 'Machine vision', anchor: '#machine-vision' },
-  { label: 'Secure data & AI', anchor: '#secure-data' },
-];
-
 export const WhatWeBuild = () => (
   <Section className="bg-white">
     <div className="px-6 md:px-12 lg:px-24 py-16 md:py-24">
@@ -91,13 +83,13 @@ export const WhatWeBuild = () => (
         limit of what we take on.
       </p>
       <div className="flex flex-wrap gap-3">
-        {buildItems.map((item) => (
+        {SERVICES.map((service) => (
           <a
-            key={item.label}
-            href={`/services${item.anchor}`}
+            key={service.anchor}
+            href={`/services#${service.anchor}`}
             className="px-5 py-3 border border-[#111111]/15 rounded-full text-sm uppercase tracking-widest hover:bg-[#111111] hover:text-white transition-colors"
           >
-            {item.label}
+            {service.title}
           </a>
         ))}
       </div>

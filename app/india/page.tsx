@@ -14,7 +14,7 @@ const SITE_URL = 'https://www.strucureo.com';
 const faqItems = [
     {
         question: 'Does Strucureo take on engineering engagements in India?',
-        answer: 'Our primary acquisition focus is the UAE and Singapore, and we take on selected enterprise and industrial engineering engagements in India case by case through our remote studio.',
+        answer: 'Yes. We work with companies in India remotely as part of our worldwide practice. Strucureo is based in Chennai and is a remote engineering studio working with clients worldwide, across North America, Europe, the Middle East and APAC.',
     },
     {
         question: 'How are engagements in India scoped and priced?',
@@ -22,7 +22,7 @@ const faqItems = [
     },
     {
         question: 'What kind of systems does Strucureo Build engineer?',
-        answer: 'Across Build, we engineer Product & Systems Engineering, Software & Infrastructure Engineering, AI & Agentic Systems Engineering, Embedded & Connected Systems, Machine Vision & Inspection, and Secure Data & AI Infrastructure.',
+        answer: 'Across Build, we engineer Systems Engineering, Software & Platforms, AI & Agent Systems, Embedded & Connected Systems, Machine Vision, and Secure Infrastructure.',
     },
     {
         question: 'How long does an engagement take?',
@@ -47,7 +47,7 @@ const faqSchema = faqPageNode(faqItems);
 
 export const metadata: Metadata = {
     title: 'Embedded AI, Agentic Operations & Secure Systems | India | Strucureo',
-    description: 'Strucureo is a remote engineering studio for embedded and physical-world AI, production agentic operations, and secure systems. Primary focus: UAE and Singapore; India case by case.',
+    description: 'We work with companies in India remotely as part of our worldwide practice. Strucureo is based in Chennai and is a remote engineering studio working with clients worldwide, across North America, Europe, the Middle East and APAC.',
     keywords: [
         'engineering studio India',
         'embedded systems engineering India',
@@ -61,7 +61,7 @@ export const metadata: Metadata = {
     },
     openGraph: {
         title: 'Embedded AI, Agentic Operations & Secure Systems | India | Strucureo',
-        description: 'Remote engineering studio for embedded AI, agentic operations, and secure systems. Primary focus: UAE and Singapore; selected India engagements case by case.',
+        description: 'We work with companies in India remotely as part of our worldwide practice. Strucureo is based in Chennai and works with clients worldwide across North America, Europe, the Middle East and APAC.',
         url: `${SITE_URL}/india`,
         siteName: 'Strucureo',
         type: 'website',
@@ -94,8 +94,8 @@ export default function IndiaPage() {
 
             <PageHero
                 eyebrow="India"
-                title="Systems engineering for selected engagements in India"
-                intro="Strucureo is an engineering studio for embedded and physical-world AI, production agentic operations, and secure systems. While our primary acquisition focus is the UAE and Singapore, we take on enterprise and industrial engagements in India case by case."
+                title="Systems engineering for teams in India"
+                intro="We work with companies in India remotely as part of our worldwide practice. Strucureo is based in Chennai and is a remote engineering studio working with clients worldwide, across North America, Europe, the Middle East and APAC."
                 definition="Strucureo operates remotely across Build, Labs, and Industries. Every engagement begins with discovery and feasibility before committing to build."
             />
 
@@ -103,7 +103,7 @@ export default function IndiaPage() {
                 {[
                     {
                         icon: Building2,
-                        title: 'Case-by-Case Industrial Focus',
+                        title: 'Enterprise & Industrial Engineering',
                         desc: 'We take on complex systems problems involving hardware–software integration, machine vision, evaluated agents, and secure infrastructure.',
                     },
                     {

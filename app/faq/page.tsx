@@ -17,7 +17,7 @@ export const faqs: FAQItem[] = [
     {
         question: 'What does Strucureo Build offer?',
         answer:
-            'Strucureo Build is our client engineering arm. We work across six capability areas: Systems Engineering, Embedded & Connected Systems, AI & Agent Systems, Machine Vision, Secure Infrastructure, and Software & Platforms.',
+            'Strucureo Build is our client engineering arm. We work across six capability areas: Systems Engineering, Software & Platforms, AI & Agent Systems, Embedded & Connected Systems, Machine Vision, and Secure Infrastructure.',
     },
     {
         question: 'How long does an engineering engagement take?',

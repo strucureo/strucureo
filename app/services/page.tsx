@@ -1,17 +1,9 @@
 import type { Metadata } from 'next';
-import type { LucideIcon } from 'lucide-react';
-import {
-    ArrowRight,
-    Bot,
-    CircuitBoard,
-    Layers,
-    ScanEye,
-    Server,
-    ShieldCheck,
-} from 'lucide-react';
+import { ArrowRight } from 'lucide-react';
 import { FAQAccordion } from '@/components/FAQAccordion';
 import { buildServiceNodes, breadcrumbList } from '@/lib/jsonld';
 import { assertNoPlaceholders } from '@/lib/guard';
+import { SERVICES as services } from '@/lib/services';
 import { SiteHeader } from '@/components/shared/SiteHeader';
 import { PageHero } from '@/components/shared/PageHero';
 import { SplitList } from '@/components/shared/SplitList';
@@ -26,71 +18,7 @@ type PageProps = {
     params: Promise<{ locale: string }>;
 };
 
-type Service = {
-    title: string;
-    description: string;
-    includes: string[];
-    icon: LucideIcon;
-};
 
-/**
- * Capability list, not a product catalogue. Each heading describes scope we can
- * work in; none of them asserts production readiness, certification or a
- * delivered result. See docs/campaign-2026-11/facts-register.md (F-05, F-06).
- */
-const services: Service[] = [
-    {
-        title: 'Systems Engineering',
-        description:
-            'Technical discovery, feasibility, prototyping, integration and product development — one path from an unclear problem to something you can operate.',
-        includes: ['Discovery', 'Feasibility', 'Prototyping', 'Integration', 'Product development'],
-        icon: Layers,
-    },
-    {
-        title: 'Software & Platforms',
-        description:
-            'Backends, platforms, APIs and systems architecture, designed for the load and the change the system will actually meet.',
-        includes: ['Backend systems', 'APIs', 'Platform architecture', 'Technical integrations', 'Infrastructure'],
-        icon: Server,
-    },
-    {
-        title: 'AI & Agent Systems',
-        description:
-            'Agents, orchestration and tool integration, built so behaviour is observed, bounded and reviewable rather than assumed.',
-        includes: ['Agent design', 'Tool integration', 'Orchestration', 'Evaluations', 'Controlled learning workflows'],
-        icon: Bot,
-    },
-    {
-        title: 'Embedded & Connected Systems',
-        description:
-            'Embedded Linux, device integration, gateways and the boundary where hardware meets software.',
-        includes: ['Embedded Linux', 'Device integration', 'Gateways', 'Sensor and bus interfaces', 'Hardware–software interfaces'],
-        icon: CircuitBoard,
-    },
-    {
-        title: 'Machine Vision',
-        description:
-            'Visual inspection and defect detection, with the feedback loop that shows whether the system is actually working on your line.',
-        includes: ['Visual inspection', 'Defect detection', 'Labelled feedback', 'Candidate evaluation', 'Controlled deployment'],
-        icon: ScanEye,
-    },
-    {
-        title: 'Secure Infrastructure',
-        description:
-            'Permissioned data access, isolation, policy enforcement and privacy-oriented architecture for systems that hold sensitive data.',
-        includes: ['Permissioned access', 'Isolation', 'Policy enforcement', 'Threat modelling', 'Privacy-oriented design'],
-        icon: ShieldCheck,
-    },
-];
-
-const serviceAnchors: Record<string, string> = {
-    'Systems Engineering': 'product-systems',
-    'Software & Platforms': 'software-infrastructure',
-    'AI & Agent Systems': 'ai-agentic',
-    'Embedded & Connected Systems': 'embedded',
-    'Machine Vision': 'machine-vision',
-    'Secure Infrastructure': 'secure-data',
-};
 
 /**
  * Engagement path. Deliberately not a fixed timeline and not a guarantee: each
@@ -361,7 +289,7 @@ export default function ServicesPage() {
                 {services.map((service, index) => (
                     <NumberedRow
                         key={service.title}
-                        id={serviceAnchors[service.title]}
+                        id={service.anchor}
                         index={index}
                         icon={<service.icon className="w-12 h-12 text-[#111111]" />}
                         title={service.title}

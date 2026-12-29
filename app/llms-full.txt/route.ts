@@ -68,7 +68,7 @@ export async function GET() {
 
 ## Markets
 
-- Remote engineering studio working with clients worldwide, across North America, Europe, the Middle East and APAC.
+- Strucureo is a remote engineering studio working with clients worldwide, across North America, Europe, the Middle East and APAC.
 
 ## Contact
 
